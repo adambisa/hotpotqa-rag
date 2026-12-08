@@ -2,8 +2,10 @@
 data/raw/
 results/*.json
 
-# Secrets
+# Secrets (keep the example template committed)
 .env
+.env.*
+!.env.example
 
 # Python / uv
 __pycache__/
@@ -14,5 +16,16 @@ wheels/
 *.egg-info
 .venv/
 
-# macOS
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.cursor/
+.idea/
 .DS_Store

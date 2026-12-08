@@ -7,7 +7,11 @@ authors = [
     { name = "Adam Bisa", email = "adambisa611@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "datasets>=5.2.0",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 hotpotqa-rag = "hotpotqa_rag:main"
