@@ -1,4 +1,11 @@
+DROP TABLE IF EXISTS question_paragraphs;
+DROP TABLE IF EXISTS questions;
+DROP TABLE IF EXISTS paragraphs;
+
+
+
 CREATE EXTENSION IF NOT EXISTS "vector";
+
 
 CREATE OR REPLACE FUNCTION join_sentences(s TEXT[])
 RETURNS TEXT
@@ -9,8 +16,10 @@ CREATE TABLE IF NOT EXISTS paragraphs (
     id SERIAL PRIMARY KEY,
     title TEXT NOT NULL UNIQUE,
     sentences TEXT[] NOT NULL,
-    body TEXT GENERATED ALWAYS AS (join_sentences(sentences)) STORED
+    body TEXT GENERATED ALWAYS AS (join_sentences(sentences)) STORED,
+    tsv TSVECTOR GENERATED ALWAYS AS (to_tsvector('english', title || ' '|| join_sentences(sentences))) STORED
 );
+CREATE INDEX IF NOT EXISTS paragraphs_tsv_idx ON paragraphs USING GIN (tsv);
 
 CREATE TABLE IF NOT EXISTS questions (
     id TEXT PRIMARY KEY,

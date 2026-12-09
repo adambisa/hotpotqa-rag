@@ -4,7 +4,7 @@ import retrievers
 import metrics
 import random
 
-K = 10
+K = 2
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Score a retriever on the sample.")
