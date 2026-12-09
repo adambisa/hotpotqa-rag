@@ -1,0 +1,77 @@
+Question: Who was the defense counsel of a German woman who underwent Catholic exorcism rites during the year before her death?
+
+Passages:
+Anneliese Michel ] (21 September 1952 – 1 July 1976) was a German woman who underwent Catholic exorcism rites during the year before her death. Later investigation determined that she was malnourished and dehydrated; her parents and the priests responsible were charged with negligent homicide. She was diagnosed with epileptic psychosis (temporal lobe epilepsy) and had a history of psychiatric treatment, which was overall not effective. Her condition worsened with her displaying various other symptoms which she took medication for as well. Michel and her family became convinced she was possessed by demons. The case attracted media and public attention because of the priests' unusual decision to employ a 400-year-old ritual of exorcism. The film "The Exorcism of Emily Rose" is loosely based on her story.
+
+Anna Ecklund (sometimes documented as Emma Schmidt) was an American woman whose alleged demonic possession and exorcism occurred over several decades, culminating in an extensive exorcism that lasted from August 18 to December 23, 1928 in Earling, Iowa. Ecklund was said to have exhibited symptoms akin to possession beginning at age fourteen, and was forty six-years-old during her final exorcism by Father Theophilus Riesinger, a German Roman Catholic priest.
+
+These passages are only the first step. Name the entity mentioned in them (or in the question) that we must look up next to answer the question.
+Reply as JSON: {"bridge": "<entity name>"}
+
+{"bridge": "Anna Ecklund"}
+Q:       Who was the defense counsel of a German woman who underwent Catholic exorcism rites during the year before her death?
+bridge:  Anna Ecklund MISS
+missing: Erich Schmidt-Leichner (14 October 1910 – 17 March 1983) was
+
+Question: The creator of "Wallace and Gromit" also created what animation comedy that matched animated zoo animals with a soundtrack of people talking about their homes? 
+
+Passages:
+Wallace and Gromit is a British clay animation comedy series created by Nick Park of Aardman Animations. The series consists of four short films and a feature-length film. The series centres on Wallace, a good-natured, eccentric, cheese-loving inventor, along with his companion Gromit, a silent yet loyal and intelligent anthropomorphic dog. Wallace was originally voiced by veteran actor Peter Sallis, but as of 2011, this role has been passed on to Ben Whitehead. Gromit remains silent, communicating only through means of facial expressions and body language.
+
+Wallace & Gromit in Project Zoo is a platform video game, the first featuring Aardman Animations' characters Wallace & Gromit. The game was developed by Frontier Developments for the PlayStation 2, Xbox (not compatible with Xbox 360), GameCube and Microsoft Windows. The game features the voice of Wallace, Peter Sallis.
+
+These passages are only the first step. Name the entity mentioned in them (or in the question) that we must look up next to answer the question.
+Reply as JSON: {"bridge": "<entity name>"}
+
+{"bridge": "Nick Park"}
+Q:       The creator of "Wallace and Gromit" also created what animation comedy that matched animated zoo animals with a soundtrack of people talking about their homes? 
+bridge:  Nick Park OK
+missing: Creature Comforts is a stop motion clay animation comedy moc
+missing: Nicholas Wulstan "Nick" Park, CBE (born 6 December 1958) is 
+
+Question: The astronomer who formulated the theory of stellar nucleosynthesis co-authored what landmark paper?
+
+Passages:
+Sir Fred Hoyle FRS (24 June 1915 – 20 August 2001) was an English astronomer who formulated the theory of stellar nucleosynthesis. He also held controversial stances on other scientific matters—in particular his rejection of the "Big Bang" theory, a term coined by him on BBC radio, and his promotion of panspermia as the origin of life on Earth. He also wrote science fiction novels, short stories and radio plays, and co-authored twelve books with his son, Geoffrey Hoyle.
+
+Stellar nucleosynthesis is the process by which the natural abundances of the chemical elements within stars change due to nuclear fusion reactions in the cores and their overlying mantles. Stars are said to evolve (age) with changes in the abundances of the elements within. Core fusion increases the atomic weight of elements and reduces the number of particles, which would lead to a pressure loss except that gravitation leads to contraction, an increase of temperature, and a balance of forces. A star loses most of its mass when it is ejected late in the star's lifetime, thereby increasing the abundance of elements heavier than helium in the interstellar medium. The term supernova nucleosynthesis is used to describe the creation of elements during the evolution and explosion of a pre-supernova star, a concept put forth by Fred Hoyle in 1954. A stimulus to the development of the theory of nucleosynthesis was the discovery of variations in the abundances of elements found in the universe. Those abundances, when plotted on a graph as a function of atomic number of the element, have a jagged sawtooth shape that varies by factors of tens of millions. This suggested a natural process that is not random. Such a graph of the abundances can be seen at History of nucleosynthesis theory article. Of the several processes of nucleosynthesis, stellar nucleosynthesis is the dominating contributor to elemental abundances in the universe.
+
+These passages are only the first step. Name the entity mentioned in them (or in the question) that we must look up next to answer the question.
+Reply as JSON: {"bridge": "<entity name>"}
+
+{"bridge": "Sir Fred Hoyle"}
+Q:       The astronomer who formulated the theory of stellar nucleosynthesis co-authored what landmark paper?
+bridge:  Sir Fred Hoyle MISS
+missing: The BFH paper, named after the initials of the authors of th
+
+Question: What unit of the Air National Guard is located at a base that was home to the 509th Bomb Wing flying the General Dynamics FB-111A?
+
+Passages:
+Pease Air National Guard Base is a New Hampshire Air National Guard base located at Portsmouth International Airport at Pease in New Hampshire. It occupies a portion of what was once Pease Air Force Base, a former Strategic Air Command facility with a base-related population of 10,000 and which was home to the 509th Bomb Wing (509 BW) flying the General Dynamics FB-111A. Pease AFB was closed pursuant to 1991 Base Realignment and Closure Commission action, with the 509 BW transferring to Whiteman AFB, Missouri. In 1983, investigations had shown soil and water contamination with degreasers and JP-4 jet fuel, and in 1990 the base was put on the National Priorities List of superfund sites. As of 2015, after 25 years of the Pease Development Authority's work, Pease International Tradeport has 275 businesses employing close to 10,000 civilian workers.
+
+The 509th Bomb Wing (509 BW) is a United States Air Force unit assigned to the Air Force Global Strike Command, Eighth Air Force. It is stationed at Whiteman Air Force Base, Missouri.
+
+These passages are only the first step. Name the entity mentioned in them (or in the question) that we must look up next to answer the question.
+Reply as JSON: {"bridge": "<entity name>"}
+
+{"bridge": "Pease Air National Guard Base"}
+Q:       What unit of the Air National Guard is located at a base that was home to the 509th Bomb Wing flying the General Dynamics FB-111A?
+bridge:  Pease Air National Guard Base OK
+missing: The 133d Air Refueling Squadron (133 ARS) is a unit of the N
+
+Question: When was the city George Consider Hale was born in founded?
+
+Passages:
+George Consider Hale (1850-1923) was fire chief in Kansas City, Missouri from 1882 to 1902. During this time he competed in the international firemen competition in Paris, and another in London in 1893. He was also the holder of more than 60 patents for fire fighting equipment. He is an honoree of Kansas City Fire Brigade's Hall of Fame.
+
+Matthew F. "Matt" Hale (born July 27, 1971) is an American white supremacist leader and a convicted felon. Hale was the founder of the East Peoria, Illinois-based white separatist group then known as the World Church of the Creator (now called The Creativity Movement), and he declared himself its "Pontifex Maximus" (Latin for "highest priest") in continuation of the Church of the Creator organization founded by Ben Klassen in 1973.
+
+These passages are only the first step. Name the entity mentioned in them (or in the question) that we must look up next to answer the question.
+Reply as JSON: {"bridge": "<entity name>"}
+
+{"bridge": "Kansas City, Missouri"}
+Q:       When was the city George Consider Hale was born in founded?
+bridge:  Kansas City, Missouri MISS
+missing: Kansas City is the largest city in Missouri, United States, 
+
+bridge found in missing gold: 2/5

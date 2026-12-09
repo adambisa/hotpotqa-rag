@@ -16,7 +16,8 @@ RETRIEVERS = {
     "hybrid_1.0": partial(retrievers.hybrid_retriever, weights=(1.0, 1.0)),
     "hybrid_0.5": partial(retrievers.hybrid_retriever, weights=(0.5, 1.0)),
     "hybrid_0.25": partial(retrievers.hybrid_retriever, weights=(0.25, 1.0)),
-    "rerank": retrievers.rerank_retriever
+    "rerank": retrievers.rerank_retriever,
+    "multihop": retrievers.multihop_retriever
 }
 
 

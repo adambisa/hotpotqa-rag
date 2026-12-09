@@ -10,6 +10,9 @@ from fusion import rrf
 
 from rerank import rerank
 
+from multihop import extract_bridge
+
+
 def random_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "global"], k:int, rng:random.Random)->list[int]:
     if k < 1: 
         raise ValueError("k has to be 1 or greater")
@@ -79,3 +82,37 @@ def rerank_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", 
     bodies = db.fetch_bodies_by_ids(cur, candidates)
 
     return rerank(question, candidates, bodies)[:k]
+
+HYBRID_WEIGHTS = (0.25, 1.0)  # fts, vector
+
+
+def hybrid_by_text(cur, text, question_id, scope, depth):
+    query_vector = embed_query(text)
+    if scope == "global":
+        fts_ids = db.search_fts_global(cur, text, HYBRID_DEPTH)
+        vct_ids = db.search_vector_global(cur, query_vector, HYBRID_DEPTH)
+    elif scope == "pool":
+        fts_ids = db.search_fts_pool(cur, question_id, text, HYBRID_DEPTH)
+        vct_ids = db.search_vector_pool(cur, question_id, query_vector, HYBRID_DEPTH)
+    else:
+        raise ValueError(f"unknown scope: {scope}")
+    return rrf([fts_ids, vct_ids], weights=HYBRID_WEIGHTS)[:depth]
+
+
+def rerank_by_text(cur, text, question_id, scope, k):
+    candidates = hybrid_by_text(cur, text, question_id, scope, RERANK_DEPTH)
+    bodies = db.fetch_bodies_by_ids(cur, candidates)
+    return rerank(text, candidates, bodies)[:k]
+
+
+def multihop_retriever(cur, question_id, scope, k, rng=None):
+    question = db.fetch_question_text(cur, question_id)
+
+    hop1 = rerank_by_text(cur, question, question_id, scope, 2)
+    hop1_bodies = db.fetch_bodies_by_ids(cur, hop1)
+    bridge = extract_bridge(question, [hop1_bodies[i] for i in hop1], cur=cur)
+
+    hop2 = rerank_by_text(cur, f"{question} {bridge}", question_id, scope, k)
+    merged = hop1 + [i for i in hop2 if i not in hop1]
+    merged = rerank(f"{question} {bridge}", merged, db.fetch_bodies_by_ids(cur, merged))
+    return merged[:k]

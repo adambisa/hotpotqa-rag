@@ -117,11 +117,35 @@ def fetch_bodies_by_ids(cur, ids) -> dict[int,str]:
     cur.execute("SELECT id, body FROM paragraphs WHERE id = ANY(%(ids)s)", {"ids": ids})
     return dict(cur.fetchall())
 
+def fetch_cached_response(cur, model: str, prompt_hash: str) -> str | None:
+    cur.execute(
+        """
+        SELECT response FROM llm_cache
+        WHERE model = %(model)s AND prompt_hash = %(prompt_hash)s
+        """,
+        {"model": model, "prompt_hash": prompt_hash},
+    )
+    row = cur.fetchone()
+    return row[0] if row else None
+
+
+def insert_cached_response(cur, model: str, prompt_hash: str, response: str) -> None:
+    cur.execute(
+        """
+        INSERT INTO llm_cache (model, prompt_hash, response)
+        VALUES (%(model)s, %(prompt_hash)s, %(response)s)
+        ON CONFLICT (model, prompt_hash) DO NOTHING
+        """,
+        {"model": model, "prompt_hash": prompt_hash, "response": response},
+    )
+    cur.connection.commit()
+
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:
             cursor.execute("SELECT version();")
             print(cursor.fetchone())
+
         
 if __name__ == "__main__":
     main()

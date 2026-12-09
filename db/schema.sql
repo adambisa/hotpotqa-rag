@@ -41,3 +41,13 @@ CREATE TABLE IF NOT EXISTS question_paragraphs (
     gold_sentences INTEGER[] NOT NULL DEFAULT '{}',
     PRIMARY KEY (question_id, paragraph_id)
 );
+
+
+-- LLM response cache: not dropped on rebuild
+CREATE TABLE IF NOT EXISTS llm_cache (
+    model       TEXT        NOT NULL,
+    prompt_hash TEXT        NOT NULL,
+    response    TEXT        NOT NULL,
+    created_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+    PRIMARY KEY (model, prompt_hash)
+);

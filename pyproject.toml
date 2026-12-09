@@ -10,8 +10,10 @@ requires-python = ">=3.12"
 dependencies = [
     "datasets>=5.2.0",
     "fastembed>=0.9.1",
+    "ollama>=0.6.5",
     "pgvector>=0.5.1",
     "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]
 
