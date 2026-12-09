@@ -4,6 +4,7 @@ import random
 import db
 import metrics
 import retrievers
+from functools import partial
 
 KS = (2, 5, 10)
 SCOPES = ("pool", "global")
@@ -11,7 +12,10 @@ RETRIEVERS = {
     "random": retrievers.random_retriever,
     "fts": retrievers.fts_retriever,
     "vector": retrievers.vector_retriever,
-    "hybrid": retrievers.hybrid_retriever
+    
+    "hybrid_1.0": partial(retrievers.hybrid_retriever, weights=(1.0, 1.0)),
+    "hybrid_0.5": partial(retrievers.hybrid_retriever, weights=(0.5, 1.0)),
+    "hybrid_0.25": partial(retrievers.hybrid_retriever, weights=(0.25, 1.0)),
 }
 
 
@@ -51,7 +55,7 @@ def main():
         for name in names:
             for scope in scopes:
                 rates = run_eval(cur, questions, gold_by_question, RETRIEVERS[name], scope, args.seed)
-                print(f"{name:<10}{scope:<8}" + "".join(f"{rates[c]:>9.1%}" for c in columns))
+                print(f"{name:<12}{scope:<8}" + "".join(f"{rates[c]:>9.1%}" for c in columns))
 
 
 if __name__ == "__main__":
