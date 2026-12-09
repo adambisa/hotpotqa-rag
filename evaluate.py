@@ -45,19 +45,27 @@ def main():
     args = parse_args()
     names = [args.retriever] if args.retriever else list(RETRIEVERS)
     scopes = [args.scope] if args.scope else list(SCOPES)
-    columns = [f"{m}@{k}" for k in KS for m in ("any", "both")]
 
     with db.connect_to_db() as conn, conn.cursor() as cur:
-        questions = db.fetch_questions(cur)
-        gold_by_question = {
-            question_id: db.fetch_gold_ids(cur, question_id)
-            for question_id, _ in questions
+        questions = db.fetch_questions(cur)                      # [(qid, type), ...]
+        gold_by_question = {qid: db.fetch_gold_ids(cur, qid) for qid, _ in questions}
+
+        groups = {
+            "bridge": [q for q in questions if q[1] == "bridge"],
+            "comparison": [q for q in questions if q[1] == "comparison"],
         }
-        print(f"{'retriever':<10}{'scope':<8}" + "".join(f"{c:>9}" for c in columns))
+
+        header = f"{'retriever':<12}{'scope':<8}{'type':<12}"
+        header += "".join(f"{f'{m}@{k}':>9}" for k in KS for m in ("any", "both"))
+        print(header)
+
         for name in names:
             for scope in scopes:
-                rates = run_eval(cur, questions, gold_by_question, RETRIEVERS[name], scope, args.seed)
-                print(f"{name:<12}{scope:<8}" + "".join(f"{rates[c]:>9.1%}" for c in columns))
+                for group, qs in groups.items():
+                    rates = run_eval(cur, qs, gold_by_question, RETRIEVERS[name], scope, args.seed)
+                    row = f"{name:<12}{scope:<8}{group:<12}"
+                    row += "".join(f"{v:>9.1%}" for v in rates.values())
+                    print(row)
 
 
 if __name__ == "__main__":
