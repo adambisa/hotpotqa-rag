@@ -17,7 +17,9 @@ CREATE TABLE IF NOT EXISTS paragraphs (
     title TEXT NOT NULL UNIQUE,
     sentences TEXT[] NOT NULL,
     body TEXT GENERATED ALWAYS AS (join_sentences(sentences)) STORED,
-    tsv TSVECTOR GENERATED ALWAYS AS (to_tsvector('english', title || ' '|| join_sentences(sentences))) STORED
+    tsv TSVECTOR GENERATED ALWAYS AS (to_tsvector('english', title || ' '|| join_sentences(sentences))) STORED,
+    -- 384 = bge-small-en-v1.5 embedding size
+    embedding VECTOR(384) 
 );
 CREATE INDEX IF NOT EXISTS paragraphs_tsv_idx ON paragraphs USING GIN (tsv);
 

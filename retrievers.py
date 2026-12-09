@@ -3,6 +3,8 @@ from typing import Literal
 import psycopg
 import db
 
+from embeddings import embed_query
+
 def random_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "global"], k:int, rng:random.Random)->list[int]:
     if k < 1: 
         raise ValueError("k has to be 1 or greater")
@@ -26,6 +28,21 @@ def fts_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "gl
         ids = db.search_fts_pool(cur, question_id, text, k)
     elif scope == "global":
         ids = db.search_fts_global(cur, text, k)
+    else:
+        raise ValueError(f"unknown scope: {scope!r}")
+    return ids
+
+
+
+def vector_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "global"], k:int, rng: random.Random)->list[int]:
+    if k < 1:
+        raise ValueError("k has to be 1 or greater")
+    text = db.fetch_question_text(cur, question_id)
+    query_vector = embed_query(text)
+    if scope =="pool":
+        ids = db.search_vector_pool(cur, question_id, query_vector, k)
+    elif scope == "global":
+        ids = db.search_vector_global(cur, query_vector, k)
     else:
         raise ValueError(f"unknown scope: {scope!r}")
     return ids

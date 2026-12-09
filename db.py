@@ -1,11 +1,13 @@
 import psycopg
 from dotenv import load_dotenv
 import os
+from pgvector.psycopg import register_vector
 
 load_dotenv()
 
 def connect_to_db():
     conn = psycopg.connect(os.getenv("DATABASE_URL"))
+    register_vector(conn)
     return conn
 
 def close_db_connection(conn):
@@ -17,6 +19,9 @@ def insert_paragraphs(cur, rows):
         "ON CONFLICT (title) DO NOTHING",
         rows
     )
+def update_embeddings(cur, rows:list[dict]):
+    cur.executemany("UPDATE paragraphs SET embedding = %(embedding)s WHERE id = %(id)s", rows)
+
 def insert_questions(cur, rows):
     cur.executemany(
         "INSERT INTO questions (id, question, answer, type, level) "
@@ -84,7 +89,30 @@ def search_fts_pool(cur, question_id: str, text: str, k: int) -> list[int]:
         {"question_id": question_id, "text": text, "k": k},
     )
     return [row[0] for row in cur.fetchall()]
-    
+
+def fetch_paragraph_bodies(cur) -> list[tuple[int, str]]:
+    cur.execute("SELECT id, body FROM paragraphs ORDER BY id")
+    return cur.fetchall()
+
+def search_vector_global(cur, query_vector, k):
+    cur.execute("SELECT id FROM paragraphs ORDER BY embedding <=> %(query_vector)s LIMIT %(k)s", ({"query_vector": query_vector, "k": k}))
+    return [row[0] for row in cur.fetchall()]
+
+def search_vector_pool(cur, question_id: str, query_vec, k: int) -> list[int]:
+    cur.execute(
+        """
+        SELECT id FROM paragraphs
+        WHERE id IN (
+            SELECT paragraph_id FROM question_paragraphs
+            WHERE question_id = %(question_id)s
+        )
+        ORDER BY embedding <=> %(query_vec)s
+        LIMIT %(k)s
+        """,
+        {"question_id": question_id, "query_vec": query_vec, "k": k},
+    )
+    return [row[0] for row in cur.fetchall()]
+
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:
