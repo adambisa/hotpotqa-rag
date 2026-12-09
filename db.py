@@ -113,6 +113,10 @@ def search_vector_pool(cur, question_id: str, query_vec, k: int) -> list[int]:
     )
     return [row[0] for row in cur.fetchall()]
 
+def fetch_bodies_by_ids(cur, ids) -> dict[int,str]:
+    cur.execute("SELECT id, body FROM paragraphs WHERE id = ANY(%(ids)s)", {"ids": ids})
+    return dict(cur.fetchall())
+
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:

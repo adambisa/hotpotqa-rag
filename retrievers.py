@@ -5,7 +5,10 @@ import db
 
 from embeddings import embed_query
 
+
 from fusion import rrf
+
+from rerank import rerank
 
 def random_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "global"], k:int, rng:random.Random)->list[int]:
     if k < 1: 
@@ -66,3 +69,13 @@ def hybrid_retriever(cur: psycopg.Cursor, question_id: str, scope: Literal["pool
     else:
         raise ValueError(f"unknown scope: {scope!r}")
     return ids[:k]
+
+RERANK_DEPTH = 20
+
+
+def rerank_retriever(cur:psycopg.Cursor, question_id:str, scope:Literal["pool", "global"], k:int, rng: random.Random)->list[int]:
+    candidates = hybrid_retriever(cur, question_id, scope, k, rng)
+    question = db.fetch_question_text(cur, question_id)
+    bodies = db.fetch_bodies_by_ids(cur, candidates)
+
+    return rerank(question, candidates, bodies)[:k]
