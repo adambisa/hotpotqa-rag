@@ -37,6 +37,22 @@ def fetch_title_ids(cur):
     cur.execute("SELECT title, id FROM paragraphs")
     return dict(cur.fetchall())
 
+def fetch_gold_ids(cur, question_id):
+    cur.execute("SELECT paragraph_id FROM question_paragraphs WHERE question_id = %s AND is_gold", (question_id,))
+    return {row[0] for row in cur.fetchall()}
+
+def fetch_pool_ids(cur, question_id):
+    cur.execute("SELECT paragraph_id FROM question_paragraphs WHERE question_id = %s ORDER BY paragraph_id", (question_id,))
+    return [row[0] for row in cur.fetchall()]
+
+def fetch_global_ids(cur):
+    cur.execute("SELECT id FROM paragraphs ORDER BY id")
+    return [row[0] for row in cur.fetchall()]
+    
+def fetch_questions(cur):
+    cur.execute("SELECT id, type FROM QUESTIONS ORDER BY id")
+    return cur.fetchall()
+
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:
