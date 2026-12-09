@@ -139,6 +139,9 @@ def insert_cached_response(cur, model: str, prompt_hash: str, response: str) -> 
         {"model": model, "prompt_hash": prompt_hash, "response": response},
     )
     cur.connection.commit()
+def fetch_gold_answer(cur, question_id):
+    cur.execute("SELECT answer FROM questions WHERE id = %s", (question_id,))
+    return cur.fetchone()[0]
 
 def main():
     with connect_to_db() as conn:
