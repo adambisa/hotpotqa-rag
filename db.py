@@ -69,7 +69,7 @@ def search_fts_global(cur, text: str, k: int) -> list[int]:
     cur.execute(
         """
         SELECT id FROM paragraphs
-        ORDER BY ts_rank(tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
+        ORDER BY ts_rank('{0.1, 0.2, 0.4, 0.3}', tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
         LIMIT %(k)s
         """,
         {"text": text, "k": k},
@@ -83,7 +83,7 @@ def search_fts_pool(cur, question_id: str, text: str, k: int) -> list[int]:
             SELECT paragraph_id FROM question_paragraphs
             WHERE question_id = %(question_id)s
         )
-        ORDER BY ts_rank(tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
+        ORDER BY ts_rank('{0.1, 0.2, 0.4, 0.3}', tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
         LIMIT %(k)s
         """,
         {"question_id": question_id, "text": text, "k": k},

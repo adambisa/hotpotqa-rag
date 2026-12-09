@@ -17,7 +17,10 @@ CREATE TABLE IF NOT EXISTS paragraphs (
     title TEXT NOT NULL UNIQUE,
     sentences TEXT[] NOT NULL,
     body TEXT GENERATED ALWAYS AS (join_sentences(sentences)) STORED,
-    tsv TSVECTOR GENERATED ALWAYS AS (to_tsvector('english', title || ' '|| join_sentences(sentences))) STORED,
+    tsv TSVECTOR GENERATED ALWAYS AS (
+    setweight(to_tsvector('english', title), 'A') ||
+    setweight(to_tsvector('english', join_sentences(sentences)), 'D')
+    )  STORED,
     -- 384 = bge-small-en-v1.5 embedding size
     embedding VECTOR(384) 
 );
