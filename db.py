@@ -53,6 +53,38 @@ def fetch_questions(cur):
     cur.execute("SELECT id, type FROM QUESTIONS ORDER BY id")
     return cur.fetchall()
 
+def fetch_question_text(cur, question_id) -> str:
+    cur.execute("SELECT question FROM questions WHERE id = %s", (question_id,))
+    row = cur.fetchone()
+    if row is None:
+        raise ValueError(f"unknown question: {question_id!r}")
+    return row[0]
+
+def search_fts_global(cur, text: str, k: int) -> list[int]:
+    cur.execute(
+        """
+        SELECT id FROM paragraphs
+        ORDER BY ts_rank(tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
+        LIMIT %(k)s
+        """,
+        {"text": text, "k": k},
+    )
+    return [row[0] for row in cur.fetchall()]
+def search_fts_pool(cur, question_id: str, text: str, k: int) -> list[int]:
+    cur.execute(
+        """
+        SELECT id FROM paragraphs
+        WHERE id IN (
+            SELECT paragraph_id FROM question_paragraphs
+            WHERE question_id = %(question_id)s
+        )
+        ORDER BY ts_rank(tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
+        LIMIT %(k)s
+        """,
+        {"question_id": question_id, "text": text, "k": k},
+    )
+    return [row[0] for row in cur.fetchall()]
+    
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:

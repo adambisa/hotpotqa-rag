@@ -6,9 +6,11 @@ import random
 
 K = 2
 
+RETRIEVERS = {"random": retrievers.random_retriever, "fts": retrievers.fts_retriever}
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Score a retriever on the sample.")
-    parser.add_argument("--retriever", choices=["random"], default="random")
+    parser.add_argument("--retriever", choices=RETRIEVERS, default="fts")
     parser.add_argument("--scope", choices=["pool", "global"], required=True)
     parser.add_argument("--repeats", type=int, default=1)
     parser.add_argument("--seed", type=int, default=42)
@@ -25,10 +27,10 @@ def main():
             for question_id, _ in questions
         }
         rng = random.Random(args.seed)
+        retriever = RETRIEVERS[args.retriever]
         for question_id, question_type in questions:
-            retrieved = retrievers.random_retriever(cur, question_id, args.scope, K,  rng)
+            retrieved = retriever(cur, question_id, args.scope, K,  rng)
             gold = gold_by_question[question_id]
-            metrics.any_at_k(retrieved, gold, K)
             scores.append({
                 "question_id": question_id,
                 "type": question_type,
