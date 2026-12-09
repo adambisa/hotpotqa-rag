@@ -11,6 +11,7 @@ RETRIEVERS = {
     "random": retrievers.random_retriever,
     "fts": retrievers.fts_retriever,
     "vector": retrievers.vector_retriever,
+    "hybrid": retrievers.hybrid_retriever
 }
 
 
