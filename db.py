@@ -143,6 +143,10 @@ def fetch_gold_answer(cur, question_id):
     cur.execute("SELECT answer FROM questions WHERE id = %s", (question_id,))
     return cur.fetchone()[0]
 
+def fetch_pages(cur, ids):
+    cur.execute("SELECT id, title, body FROM paragraphs WHERE id = ANY(%s)", (list(ids),))
+    return {pid: (title, body) for pid, title, body in cur.fetchall()}
+    
 def main():
     with connect_to_db() as conn:
         with conn.cursor() as cursor:

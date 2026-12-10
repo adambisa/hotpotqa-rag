@@ -42,6 +42,5 @@ def main():
             em, f = run_qa(cur, questions, PASSAGE_SOURCES[name])
             print(f"{name:<10}{em:>8.1%}{f:>8.1%}")
 
-
 if __name__ == "__main__":
     main()

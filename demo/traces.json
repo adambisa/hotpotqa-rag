@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "5a710d155542994082a3e520",
+    "question": "Who was the defense counsel of a German woman who underwent Catholic exorcism rites during the year before her death?",
+    "type": "bridge",
+    "gold_answer": "Erich Schmidt-Leichner",
+    "answer": "Erich Schmidt-Leichner",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "The Exorcism of Emily Rose",
+    "hop1": [
+      {
+        "id": 246,
+        "title": "Anneliese Michel",
+        "snippet": "Anneliese Michel ] (21 September 1952 – 1 July 1976) was a German woman who underwent Catholic exorcism rites during the year before her death. Later investigation determined that she was malnourished",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 250,
+        "title": "The Exorcism of Emily Rose",
+        "snippet": "The Exorcism of Emily Rose is a 2005 American legal drama horror film directed by Scott Derrickson and starring Laura Linney and Tom Wilkinson. The film is loosely based on the story of Anneliese Mich",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 246,
+        "title": "Anneliese Michel",
+        "snippet": "Anneliese Michel ] (21 September 1952 – 1 July 1976) was a German woman who underwent Catholic exorcism rites during the year before her death. Later investigation determined that she was malnourished",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 250,
+        "title": "The Exorcism of Emily Rose",
+        "snippet": "The Exorcism of Emily Rose is a 2005 American legal drama horror film directed by Scott Derrickson and starring Laura Linney and Tom Wilkinson. The film is loosely based on the story of Anneliese Mich",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 243,
+        "title": "Erich Schmidt-Leichner",
+        "snippet": "Erich Schmidt-Leichner (14 October 1910 – 17 March 1983) was a German lawyer who made a name as a distinguished defense counsel at the Nuremberg Trials (1945 - 1946). In 1978, he was a defense counsel",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 242,
+        "title": "Chief Defense Counsel (United States)",
+        "snippet": "The Chief Defense Counsel is a United States Department of Defense military position created by the Military Commissions Act of 2006 to supervise military and civilian defense attorneys for Guantanamo",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 241,
+        "title": "Anna Ecklund",
+        "snippet": "Anna Ecklund (sometimes documented as Emma Schmidt) was an American woman whose alleged demonic possession and exorcism occurred over several decades, culminating in an extensive exorcism that lasted ",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 246,
+        "title": "Anneliese Michel",
+        "snippet": "Anneliese Michel ] (21 September 1952 – 1 July 1976) was a German woman who underwent Catholic exorcism rites during the year before her death. Later investigation determined that she was malnourished",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 250,
+        "title": "The Exorcism of Emily Rose",
+        "snippet": "The Exorcism of Emily Rose is a 2005 American legal drama horror film directed by Scott Derrickson and starring Laura Linney and Tom Wilkinson. The film is loosely based on the story of Anneliese Mich",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 243,
+        "title": "Erich Schmidt-Leichner",
+        "snippet": "Erich Schmidt-Leichner (14 October 1910 – 17 March 1983) was a German lawyer who made a name as a distinguished defense counsel at the Nuremberg Trials (1945 - 1946). In 1978, he was a defense counsel",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 242,
+        "title": "Chief Defense Counsel (United States)",
+        "snippet": "The Chief Defense Counsel is a United States Department of Defense military position created by the Military Commissions Act of 2006 to supervise military and civilian defense attorneys for Guantanamo",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 241,
+        "title": "Anna Ecklund",
+        "snippet": "Anna Ecklund (sometimes documented as Emma Schmidt) was an American woman whose alleged demonic possession and exorcism occurred over several decades, culminating in an extensive exorcism that lasted ",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7180205542994082a3e856",
+    "question": "The creator of \"Wallace and Gromit\" also created what animation comedy that matched animated zoo animals with a soundtrack of people talking about their homes? ",
+    "type": "bridge",
+    "gold_answer": "Creature Comforts",
+    "answer": "Creature Comforts",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Shaun the Sheep",
+    "hop1": [
+      {
+        "id": 801,
+        "title": "Creature Comforts",
+        "snippet": "Creature Comforts is a stop motion clay animation comedy mockumentary franchise originating in a 1989 British humorous animated short film of the same name. The film matched animated zoo animals with ",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 803,
+        "title": "Nick Park",
+        "snippet": "Nicholas Wulstan \"Nick\" Park, CBE (born 6 December 1958) is an English director, writer and animator best known as the creator of \"Wallace and Gromit\" and \"Shaun the Sheep\". Park has been nominated fo",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 803,
+        "title": "Nick Park",
+        "snippet": "Nicholas Wulstan \"Nick\" Park, CBE (born 6 December 1958) is an English director, writer and animator best known as the creator of \"Wallace and Gromit\" and \"Shaun the Sheep\". Park has been nominated fo",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 801,
+        "title": "Creature Comforts",
+        "snippet": "Creature Comforts is a stop motion clay animation comedy mockumentary franchise originating in a 1989 British humorous animated short film of the same name. The film matched animated zoo animals with ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 807,
+        "title": "Wallace and Gromit",
+        "snippet": "Wallace and Gromit is a British clay animation comedy series created by Nick Park of Aardman Animations. The series consists of four short films and a feature-length film.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 805,
+        "title": "Wallace and Gromit's World of Invention",
+        "snippet": "Wallace and Gromit's World of Invention is a science-themed miniseries featuring the animated claymation characters Wallace and Gromit, made by Aardman and aired on BBC One. The BBC said in a press st",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 804,
+        "title": "Wallace &amp; Gromit in Project Zoo",
+        "snippet": "Wallace & Gromit in Project Zoo is a platform video game, the first featuring Aardman Animations' characters Wallace & Gromit. The game was developed by Frontier Developments for the PlayStation 2, Xb",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 803,
+        "title": "Nick Park",
+        "snippet": "Nicholas Wulstan \"Nick\" Park, CBE (born 6 December 1958) is an English director, writer and animator best known as the creator of \"Wallace and Gromit\" and \"Shaun the Sheep\". Park has been nominated fo",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 801,
+        "title": "Creature Comforts",
+        "snippet": "Creature Comforts is a stop motion clay animation comedy mockumentary franchise originating in a 1989 British humorous animated short film of the same name. The film matched animated zoo animals with ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 807,
+        "title": "Wallace and Gromit",
+        "snippet": "Wallace and Gromit is a British clay animation comedy series created by Nick Park of Aardman Animations. The series consists of four short films and a feature-length film.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 805,
+        "title": "Wallace and Gromit's World of Invention",
+        "snippet": "Wallace and Gromit's World of Invention is a science-themed miniseries featuring the animated claymation characters Wallace and Gromit, made by Aardman and aired on BBC One. The BBC said in a press st",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 804,
+        "title": "Wallace &amp; Gromit in Project Zoo",
+        "snippet": "Wallace & Gromit in Project Zoo is a platform video game, the first featuring Aardman Animations' characters Wallace & Gromit. The game was developed by Frontier Developments for the PlayStation 2, Xb",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a719bf25542994082a3e891",
+    "question": "The astronomer who formulated the theory of stellar nucleosynthesis co-authored what landmark paper?",
+    "type": "bridge",
+    "gold_answer": "BFH",
+    "answer": "BFH",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Sir Fred Hoyle",
+    "hop1": [
+      {
+        "id": 498,
+        "title": "Fred Hoyle",
+        "snippet": "Sir Fred Hoyle FRS (24 June 1915 – 20 August 2001) was an English astronomer who formulated the theory of stellar nucleosynthesis. He also held controversial stances on other scientific matters—in par",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 497,
+        "title": "John A. Eddy",
+        "snippet": "John Allen \"Jack\" Eddy (March 25, 1931 – June 10, 2009) was an American astronomer who published professionally under the name John A. Eddy but much of the content referencing him can be found under h",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 498,
+        "title": "Fred Hoyle",
+        "snippet": "Sir Fred Hoyle FRS (24 June 1915 – 20 August 2001) was an English astronomer who formulated the theory of stellar nucleosynthesis. He also held controversial stances on other scientific matters—in par",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 499,
+        "title": "B2FH paper",
+        "snippet": "The BFH paper, named after the initials of the authors of the paper, Margaret Burbidge, Geoffrey Burbidge, William Fowler, and Fred Hoyle, is a landmark paper of stellar physics published in \"Reviews ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 494,
+        "title": "Hans Bethe",
+        "snippet": "Hans Albrecht Bethe (] ; July 2, 1906 – March 6, 2005) was a German and American nuclear physicist who, in addition to making important contributions to astrophysics, quantum electrodynamics and solid",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 493,
+        "title": "Stellar nucleosynthesis",
+        "snippet": "Stellar nucleosynthesis is the process by which the natural abundances of the chemical elements within stars change due to nuclear fusion reactions in the cores and their overlying mantles. Stars are ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 491,
+        "title": "Alastair G. W. Cameron",
+        "snippet": "Alastair G. W.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 498,
+        "title": "Fred Hoyle",
+        "snippet": "Sir Fred Hoyle FRS (24 June 1915 – 20 August 2001) was an English astronomer who formulated the theory of stellar nucleosynthesis. He also held controversial stances on other scientific matters—in par",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 499,
+        "title": "B2FH paper",
+        "snippet": "The BFH paper, named after the initials of the authors of the paper, Margaret Burbidge, Geoffrey Burbidge, William Fowler, and Fred Hoyle, is a landmark paper of stellar physics published in \"Reviews ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 494,
+        "title": "Hans Bethe",
+        "snippet": "Hans Albrecht Bethe (] ; July 2, 1906 – March 6, 2005) was a German and American nuclear physicist who, in addition to making important contributions to astrophysics, quantum electrodynamics and solid",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 493,
+        "title": "Stellar nucleosynthesis",
+        "snippet": "Stellar nucleosynthesis is the process by which the natural abundances of the chemical elements within stars change due to nuclear fusion reactions in the cores and their overlying mantles. Stars are ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 491,
+        "title": "Alastair G. W. Cameron",
+        "snippet": "Alastair G. W.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7268235542992359bc3081",
+    "question": "What unit of the Air National Guard is located at a base that was home to the 509th Bomb Wing flying the General Dynamics FB-111A?",
+    "type": "bridge",
+    "gold_answer": "133d Air Refueling Squadron",
+    "answer": "133d Air Refueling Squadron",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Pease Air National Guard Base",
+    "hop1": [
+      {
+        "id": 981,
+        "title": "Pease Air National Guard Base",
+        "snippet": "Pease Air National Guard Base is a New Hampshire Air National Guard base located at Portsmouth International Airport at Pease in New Hampshire. It occupies a portion of what was once Pease Air Force B",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 983,
+        "title": "509th Bomb Wing",
+        "snippet": "The 509th Bomb Wing (509 BW) is a United States Air Force unit assigned to the Air Force Global Strike Command, Eighth Air Force. It is stationed at Whiteman Air Force Base, Missouri.",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 981,
+        "title": "Pease Air National Guard Base",
+        "snippet": "Pease Air National Guard Base is a New Hampshire Air National Guard base located at Portsmouth International Airport at Pease in New Hampshire. It occupies a portion of what was once Pease Air Force B",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 989,
+        "title": "133d Air Refueling Squadron",
+        "snippet": "The 133d Air Refueling Squadron (133 ARS) is a unit of the New Hampshire Air National Guard 157th Air Refueling Wing located at Pease Air National Guard Base, Portsmouth, New Hampshire, United States.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 983,
+        "title": "509th Bomb Wing",
+        "snippet": "The 509th Bomb Wing (509 BW) is a United States Air Force unit assigned to the Air Force Global Strike Command, Eighth Air Force. It is stationed at Whiteman Air Force Base, Missouri.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 986,
+        "title": "131st Bomb Wing",
+        "snippet": "The 131st Bomb Wing is a unit of the Missouri Air National Guard, stationed at Whiteman Air Force Base, Knob Noster, Missouri. If activated to federal service, the wing is gained by the United States ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 982,
+        "title": "110th Bomb Squadron",
+        "snippet": "The 110th Bomb Squadron (110 BS) is a unit of the Missouri Air National Guard 131st Bomb Wing located at Whiteman Air Force Base, Knob Noster, Missouri. The 110th is equipped with the B-2 Spirit.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 981,
+        "title": "Pease Air National Guard Base",
+        "snippet": "Pease Air National Guard Base is a New Hampshire Air National Guard base located at Portsmouth International Airport at Pease in New Hampshire. It occupies a portion of what was once Pease Air Force B",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 989,
+        "title": "133d Air Refueling Squadron",
+        "snippet": "The 133d Air Refueling Squadron (133 ARS) is a unit of the New Hampshire Air National Guard 157th Air Refueling Wing located at Pease Air National Guard Base, Portsmouth, New Hampshire, United States.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 983,
+        "title": "509th Bomb Wing",
+        "snippet": "The 509th Bomb Wing (509 BW) is a United States Air Force unit assigned to the Air Force Global Strike Command, Eighth Air Force. It is stationed at Whiteman Air Force Base, Missouri.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 986,
+        "title": "131st Bomb Wing",
+        "snippet": "The 131st Bomb Wing is a unit of the Missouri Air National Guard, stationed at Whiteman Air Force Base, Knob Noster, Missouri. If activated to federal service, the wing is gained by the United States ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 982,
+        "title": "110th Bomb Squadron",
+        "snippet": "The 110th Bomb Squadron (110 BS) is a unit of the Missouri Air National Guard 131st Bomb Wing located at Whiteman Air Force Base, Knob Noster, Missouri. The 110th is equipped with the B-2 Spirit.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a72a2935542991f9a20c546",
+    "question": "Is Velvetpark or Shape magazine written more for a lesbian and queer-identified female readership?",
+    "type": "comparison",
+    "gold_answer": "Velvetpark",
+    "answer": "Velvetpark",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Velvetpark",
+    "hop1": [
+      {
+        "id": 864,
+        "title": "Shape (magazine)",
+        "snippet": "Shape is a monthly English language fitness magazine started by Weider Publications in 1981, founded by Christine MacIntyre (a pioneer in women's free weight fitness) and became the number one women's",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 862,
+        "title": "Velvetpark",
+        "snippet": "Velvetpark: Dyke Culture in Bloom is a lesbian and feminist arts and culture website that regularly features music, literature, theater, fine arts, film, television, and social activism as it impacts ",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 864,
+        "title": "Shape (magazine)",
+        "snippet": "Shape is a monthly English language fitness magazine started by Weider Publications in 1981, founded by Christine MacIntyre (a pioneer in women's free weight fitness) and became the number one women's",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 862,
+        "title": "Velvetpark",
+        "snippet": "Velvetpark: Dyke Culture in Bloom is a lesbian and feminist arts and culture website that regularly features music, literature, theater, fine arts, film, television, and social activism as it impacts ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 866,
+        "title": "Femme",
+        "snippet": "Femme is a lesbian sexual identity that was created in the working class lesbian bar culture of the 1950s. It is a term used to distinguish feminine lesbian and bisexual women from their butch/stud le",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 868,
+        "title": "Elana Amsterdam",
+        "snippet": "Elana Amsterdam is the New York Times Bestselling author of \"Paleo Cooking from Elana's Pantry\". She writes cookbooks for gluten-free cooking, using almond flour and coconut flour as a gluten-free alt",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 869,
+        "title": "Shōjo manga",
+        "snippet": "Shōjo, shojo, or shoujo manga (少女漫画 , shōjo manga ) is manga aimed at a teenage female readership. The name romanizes the Japanese 少女 (shōjo), literally \"young woman\".",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 864,
+        "title": "Shape (magazine)",
+        "snippet": "Shape is a monthly English language fitness magazine started by Weider Publications in 1981, founded by Christine MacIntyre (a pioneer in women's free weight fitness) and became the number one women's",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 862,
+        "title": "Velvetpark",
+        "snippet": "Velvetpark: Dyke Culture in Bloom is a lesbian and feminist arts and culture website that regularly features music, literature, theater, fine arts, film, television, and social activism as it impacts ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 866,
+        "title": "Femme",
+        "snippet": "Femme is a lesbian sexual identity that was created in the working class lesbian bar culture of the 1950s. It is a term used to distinguish feminine lesbian and bisexual women from their butch/stud le",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 868,
+        "title": "Elana Amsterdam",
+        "snippet": "Elana Amsterdam is the New York Times Bestselling author of \"Paleo Cooking from Elana's Pantry\". She writes cookbooks for gluten-free cooking, using almond flour and coconut flour as a gluten-free alt",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 869,
+        "title": "Shōjo manga",
+        "snippet": "Shōjo, shojo, or shoujo manga (少女漫画 , shōjo manga ) is manga aimed at a teenage female readership. The name romanizes the Japanese 少女 (shōjo), literally \"young woman\".",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a77720255429967ab10517f",
+    "question": "In what year did both Orson Scott Card's novel \"Ender's Game\" and Keri Hulme's \"The Bone People\" come out?",
+    "type": "comparison",
+    "gold_answer": "1985",
+    "answer": "1985",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Ender's Game",
+    "hop1": [
+      {
+        "id": 611,
+        "title": "Orson Scott Card",
+        "snippet": "Orson Scott Card (born August 24, 1951) is an American novelist, critic, public speaker, essayist, and columnist. He writes in several genres but is known best for science fiction.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 614,
+        "title": "The Bone People",
+        "snippet": "The Bone People (styled by the writer and in some editions as the bone people) is a Booker Prize-winning 1984 novel by New Zealand writer Keri Hulme.",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 611,
+        "title": "Orson Scott Card",
+        "snippet": "Orson Scott Card (born August 24, 1951) is an American novelist, critic, public speaker, essayist, and columnist. He writes in several genres but is known best for science fiction.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 620,
+        "title": "Keri Hulme",
+        "snippet": "Keri Hulme (born 9 March 1947) is a New Zealand writer. Her only novel, \"The Bone People\", won the Booker Prize in 1985.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 616,
+        "title": "Ender's Game (short story)",
+        "snippet": "\"Ender's Game\" is a story by Orson Scott Card. It first appeared in the August 1977 issue of \"Analog\" magazine and was later expanded into the novel \"Ender's Game\".",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 614,
+        "title": "The Bone People",
+        "snippet": "The Bone People (styled by the writer and in some editions as the bone people) is a Booker Prize-winning 1984 novel by New Zealand writer Keri Hulme.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 617,
+        "title": "Ender in Exile",
+        "snippet": "Ender in Exile is a science fiction novel by Orson Scott Card, part of the \"Ender's Game\" series, published on November 11, 2008. It takes place between the two award-winning novels: \"Ender's Game\" an",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 611,
+        "title": "Orson Scott Card",
+        "snippet": "Orson Scott Card (born August 24, 1951) is an American novelist, critic, public speaker, essayist, and columnist. He writes in several genres but is known best for science fiction.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 620,
+        "title": "Keri Hulme",
+        "snippet": "Keri Hulme (born 9 March 1947) is a New Zealand writer. Her only novel, \"The Bone People\", won the Booker Prize in 1985.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 616,
+        "title": "Ender's Game (short story)",
+        "snippet": "\"Ender's Game\" is a story by Orson Scott Card. It first appeared in the August 1977 issue of \"Analog\" magazine and was later expanded into the novel \"Ender's Game\".",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 614,
+        "title": "The Bone People",
+        "snippet": "The Bone People (styled by the writer and in some editions as the bone people) is a Booker Prize-winning 1984 novel by New Zealand writer Keri Hulme.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 617,
+        "title": "Ender in Exile",
+        "snippet": "Ender in Exile is a science fiction novel by Orson Scott Card, part of the \"Ender's Game\" series, published on November 11, 2008. It takes place between the two award-winning novels: \"Ender's Game\" an",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a77b0395542997042120ae1",
+    "question": "Which star in the movie Hush was born April 20, 1949?",
+    "type": "bridge",
+    "gold_answer": "Jessica Lange",
+    "answer": "Jessica Lange",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Jessica Lange",
+    "hop1": [
+      {
+        "id": 419,
+        "title": "Hush (1998 film)",
+        "snippet": "Hush is a 1998 American thriller starring Gwyneth Paltrow, Johnathon Schaech, and Jessica Lange.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 411,
+        "title": "Jessica Lange",
+        "snippet": "Jessica Phyllis Lange ( ; born April 20, 1949) is an American actress who has received worldwide acclaim for her work in film, theater, and television. The recipient of several awards, including two A",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 411,
+        "title": "Jessica Lange",
+        "snippet": "Jessica Phyllis Lange ( ; born April 20, 1949) is an American actress who has received worldwide acclaim for her work in film, theater, and television. The recipient of several awards, including two A",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 419,
+        "title": "Hush (1998 film)",
+        "snippet": "Hush is a 1998 American thriller starring Gwyneth Paltrow, Johnathon Schaech, and Jessica Lange.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 255,
+        "title": "Atomic Blonde",
+        "snippet": "Atomic Blonde is a 2017 American action spy thriller film directed by David Leitch, in his first solo directorial credit, and written by Kurt Johnstad. It is based on Antony Johnston and Sam Hart's 20",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 257,
+        "title": "The Fate of the Furious",
+        "snippet": "The Fate of the Furious (alternatively known as Fast & Furious 8 and Fast 8, and often stylized as F8) is a 2017 American action film directed by F. Gary Gray and written by Chris Morgan.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 260,
+        "title": "Charlize Theron filmography",
+        "snippet": "Charlize Theron is a South African-born American actress who made her film debut in an uncredited role as a follower of a cult in the 1995 horror film \"\". Theron followed this with appearances as a hi",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 411,
+        "title": "Jessica Lange",
+        "snippet": "Jessica Phyllis Lange ( ; born April 20, 1949) is an American actress who has received worldwide acclaim for her work in film, theater, and television. The recipient of several awards, including two A",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 419,
+        "title": "Hush (1998 film)",
+        "snippet": "Hush is a 1998 American thriller starring Gwyneth Paltrow, Johnathon Schaech, and Jessica Lange.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 255,
+        "title": "Atomic Blonde",
+        "snippet": "Atomic Blonde is a 2017 American action spy thriller film directed by David Leitch, in his first solo directorial credit, and written by Kurt Johnstad. It is based on Antony Johnston and Sam Hart's 20",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 257,
+        "title": "The Fate of the Furious",
+        "snippet": "The Fate of the Furious (alternatively known as Fast & Furious 8 and Fast 8, and often stylized as F8) is a 2017 American action film directed by F. Gary Gray and written by Chris Morgan.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 260,
+        "title": "Charlize Theron filmography",
+        "snippet": "Charlize Theron is a South African-born American actress who made her film debut in an uncredited role as a follower of a cult in the 1995 horror film \"\". Theron followed this with appearances as a hi",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a78c7db55429974737f7882",
+    "question": "Who played Selby Wall in the film that Charlize Theron won an Academy Award for?",
+    "type": "bridge",
+    "gold_answer": "Christina Ricci",
+    "answer": "Christina Ricci",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Christina Ricci",
+    "hop1": [
+      {
+        "id": 254,
+        "title": "Monster (2003 film)",
+        "snippet": "Monster is a 2003 biographical crime drama film written and directed by Patty Jenkins. The film is about serial killer Aileen Wuornos, a former prostitute who was executed in Florida in 2002 for killi",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 260,
+        "title": "Charlize Theron filmography",
+        "snippet": "Charlize Theron is a South African-born American actress who made her film debut in an uncredited role as a follower of a cult in the 1995 horror film \"\". Theron followed this with appearances as a hi",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 254,
+        "title": "Monster (2003 film)",
+        "snippet": "Monster is a 2003 biographical crime drama film written and directed by Patty Jenkins. The film is about serial killer Aileen Wuornos, a former prostitute who was executed in Florida in 2002 for killi",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 255,
+        "title": "Atomic Blonde",
+        "snippet": "Atomic Blonde is a 2017 American action spy thriller film directed by David Leitch, in his first solo directorial credit, and written by Kurt Johnstad. It is based on Antony Johnston and Sam Hart's 20",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 260,
+        "title": "Charlize Theron filmography",
+        "snippet": "Charlize Theron is a South African-born American actress who made her film debut in an uncredited role as a follower of a cult in the 1995 horror film \"\". Theron followed this with appearances as a hi",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 252,
+        "title": "The Devil's Advocate (1997 film)",
+        "snippet": "The Devil's Advocate (marketed as \"Devil's Advocate\") is a 1997 U.S. supernatural psychological horror film directed by Taylor Hackford and starring Keanu Reeves, Al Pacino and Charlize Theron.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 251,
+        "title": "The Cider House Rules (soundtrack)",
+        "snippet": "The Cider House Rules is the soundtrack of the 1999 Academy Award-winning and Golden Globe-nominated film \"The Cider House Rules\" starring Tobey Maguire, Charlize Theron, Michael Caine (who won the Ac",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 254,
+        "title": "Monster (2003 film)",
+        "snippet": "Monster is a 2003 biographical crime drama film written and directed by Patty Jenkins. The film is about serial killer Aileen Wuornos, a former prostitute who was executed in Florida in 2002 for killi",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 255,
+        "title": "Atomic Blonde",
+        "snippet": "Atomic Blonde is a 2017 American action spy thriller film directed by David Leitch, in his first solo directorial credit, and written by Kurt Johnstad. It is based on Antony Johnston and Sam Hart's 20",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 260,
+        "title": "Charlize Theron filmography",
+        "snippet": "Charlize Theron is a South African-born American actress who made her film debut in an uncredited role as a follower of a cult in the 1995 horror film \"\". Theron followed this with appearances as a hi",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 252,
+        "title": "The Devil's Advocate (1997 film)",
+        "snippet": "The Devil's Advocate (marketed as \"Devil's Advocate\") is a 1997 U.S. supernatural psychological horror film directed by Taylor Hackford and starring Keanu Reeves, Al Pacino and Charlize Theron.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 251,
+        "title": "The Cider House Rules (soundtrack)",
+        "snippet": "The Cider House Rules is the soundtrack of the 1999 Academy Award-winning and Golden Globe-nominated film \"The Cider House Rules\" starring Tobey Maguire, Charlize Theron, Michael Caine (who won the Ac",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a79120755429974737f7966",
+    "question": "What is the birthday of the singer whose songs are remixed in Queen of Clubs Trilogy: Onyx Edition?",
+    "type": "bridge",
+    "gold_answer": "3 August 1980",
+    "answer": "3 August 1980",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Nadia Ali",
+    "hop1": [
+      {
+        "id": 953,
+        "title": "Queen of Clubs Trilogy: Onyx Edition",
+        "snippet": "Queens of Clubs Trilogy: Onyx Edition is the second installment in the \"Queen of Clubs Trilogy: The Best of Nadia Ali Remixed\", a compilation of remixes of tracks by singer-songwriter Nadia Ali. The a",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 999,
+        "title": "Ricky Gervais",
+        "snippet": "Ricky Dene Gervais ( ; born 25 June 1961) is an English comedian, actor, writer, producer, director, singer, and musician.",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 953,
+        "title": "Queen of Clubs Trilogy: Onyx Edition",
+        "snippet": "Queens of Clubs Trilogy: Onyx Edition is the second installment in the \"Queen of Clubs Trilogy: The Best of Nadia Ali Remixed\", a compilation of remixes of tracks by singer-songwriter Nadia Ali. The a",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 955,
+        "title": "Nadia Ali (singer)",
+        "snippet": "Nadia Ali (Urdu: ‎ , born 3 August 1980) is a Pakistani American singer-songwriter. Ali gained prominence in 2001 as the frontwoman and songwriter of the band iiO after their first debut single \"Raptu",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 959,
+        "title": "Queen of Clubs Trilogy: Ruby Edition",
+        "snippet": "'Queens of Clubs Trilogy: The Best of Nadia Ali Remixed' is a three-part compilation of remixed tracks by singer-songwriter Nadia Ali. The albums feature songs from her time as one-half of iiO and her",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 63,
+        "title": "Nicki Minaj",
+        "snippet": "Onika Tanya Maraj (born December 8, 1982), known professionally as Nicki Minaj ( ), is a rapper, singer, songwriter and model. Born in Saint James, Trinidad and Tobago and raised in Queens, New York, ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 956,
+        "title": "Queen of Clubs Trilogy: Diamond Edition",
+        "snippet": "Queens of Clubs Trilogy: Diamond Edition is a remix album by singer-songwriter Nadia Ali. The \"Diamond Edition\" is the final installment in Ali's three-part compilation, \"Queen of Clubs Trilogy: The B",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 953,
+        "title": "Queen of Clubs Trilogy: Onyx Edition",
+        "snippet": "Queens of Clubs Trilogy: Onyx Edition is the second installment in the \"Queen of Clubs Trilogy: The Best of Nadia Ali Remixed\", a compilation of remixes of tracks by singer-songwriter Nadia Ali. The a",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 955,
+        "title": "Nadia Ali (singer)",
+        "snippet": "Nadia Ali (Urdu: ‎ , born 3 August 1980) is a Pakistani American singer-songwriter. Ali gained prominence in 2001 as the frontwoman and songwriter of the band iiO after their first debut single \"Raptu",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 959,
+        "title": "Queen of Clubs Trilogy: Ruby Edition",
+        "snippet": "'Queens of Clubs Trilogy: The Best of Nadia Ali Remixed' is a three-part compilation of remixed tracks by singer-songwriter Nadia Ali. The albums feature songs from her time as one-half of iiO and her",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 999,
+        "title": "Ricky Gervais",
+        "snippet": "Ricky Dene Gervais ( ; born 25 June 1961) is an English comedian, actor, writer, producer, director, singer, and musician.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 63,
+        "title": "Nicki Minaj",
+        "snippet": "Onika Tanya Maraj (born December 8, 1982), known professionally as Nicki Minaj ( ), is a rapper, singer, songwriter and model. Born in Saint James, Trinidad and Tobago and raised in Queens, New York, ",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7a96b055429941d65f26d7",
+    "question": "What is the central institution of Cheyenne Indian tribal governance that Ehyophsta was not a member of?",
+    "type": "bridge",
+    "gold_answer": "the Council of Forty-four",
+    "answer": "Council of Forty-four",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Council of Forty-four",
+    "hop1": [
+      {
+        "id": 849,
+        "title": "Cheyenne military societies",
+        "snippet": "Cheyenne military societies are one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the Council of Forty-four. While council chiefs are responsible fo",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 848,
+        "title": "Council of Forty-four",
+        "snippet": "The Council of Forty-four was one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the military societies such as the Dog Soldiers. The influence of th",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 848,
+        "title": "Council of Forty-four",
+        "snippet": "The Council of Forty-four was one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the military societies such as the Dog Soldiers. The influence of th",
+        "score": 1.0,
+        "is_gold": false
+      },
+      {
+        "id": 849,
+        "title": "Cheyenne military societies",
+        "snippet": "Cheyenne military societies are one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the Council of Forty-four. While council chiefs are responsible fo",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 841,
+        "title": "Ehyophsta",
+        "snippet": "Ehyophsta (Cheyenne for \"Yellow-Haired Woman\") was a Cheyenne woman. She was the daughter of Stands-in-the-Timber who died in 1849, and she was the niece of Bad Faced Bull.",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 842,
+        "title": "Lean Bear",
+        "snippet": "Lean Bear (Cheyenne name Awoninahku, 1813–1864), alternatively translated as Starving Bear, was a Cheyenne peace chief. He was a member of the Council of Forty-four, a tribal governance devoted to mai",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 846,
+        "title": "Cheyenne",
+        "snippet": "The Cheyenne ( ) are one of the Indigenous peoples of the Great Plains and their language is of the Algonquian language family. The Cheyenne comprise two Native American tribes, the Só'taeo'o or Só'ta",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 848,
+        "title": "Council of Forty-four",
+        "snippet": "The Council of Forty-four was one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the military societies such as the Dog Soldiers. The influence of th",
+        "score": 1.0,
+        "is_gold": false
+      },
+      {
+        "id": 849,
+        "title": "Cheyenne military societies",
+        "snippet": "Cheyenne military societies are one of the two central institutions of traditional Cheyenne Indian tribal governance, the other being the Council of Forty-four. While council chiefs are responsible fo",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 841,
+        "title": "Ehyophsta",
+        "snippet": "Ehyophsta (Cheyenne for \"Yellow-Haired Woman\") was a Cheyenne woman. She was the daughter of Stands-in-the-Timber who died in 1849, and she was the niece of Bad Faced Bull.",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 842,
+        "title": "Lean Bear",
+        "snippet": "Lean Bear (Cheyenne name Awoninahku, 1813–1864), alternatively translated as Starving Bear, was a Cheyenne peace chief. He was a member of the Council of Forty-four, a tribal governance devoted to mai",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 846,
+        "title": "Cheyenne",
+        "snippet": "The Cheyenne ( ) are one of the Indigenous peoples of the Great Plains and their language is of the Algonquian language family. The Cheyenne comprise two Native American tribes, the Só'taeo'o or Só'ta",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7b12a355429927d897bf2a",
+    "question": "When was the palace founded at which Columba de Dunbar died in 1435?",
+    "type": "bridge",
+    "gold_answer": "the late 12th Century",
+    "answer": "the late 12th Century",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Spynie Palace",
+    "hop1": [
+      {
+        "id": 141,
+        "title": "Columba de Dunbar",
+        "snippet": "Columba de Dunbar ( 1386 – 1435) was Bishop of Moray from 1422 until his death at Spynie Palace near Elgin sometime before 7 November 1435.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 145,
+        "title": "Gospatric, Earl of Northumbria",
+        "snippet": "Gospatric or Cospatric (from the Cumbric \"Servant of Saint Patrick\"), (died after 1073), was Earl of Northumbria, or of Bernicia, and later lord of sizable estates around Dunbar. While his paternal an",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 141,
+        "title": "Columba de Dunbar",
+        "snippet": "Columba de Dunbar ( 1386 – 1435) was Bishop of Moray from 1422 until his death at Spynie Palace near Elgin sometime before 7 November 1435.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 149,
+        "title": "Spynie Palace",
+        "snippet": "Spynie Palace, also known as Spynie Castle, was the fortified seat of the Bishops of Moray for about 500 years. The founding of the palace dates back to the late 12th Century.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 145,
+        "title": "Gospatric, Earl of Northumbria",
+        "snippet": "Gospatric or Cospatric (from the Cumbric \"Servant of Saint Patrick\"), (died after 1073), was Earl of Northumbria, or of Bernicia, and later lord of sizable estates around Dunbar. While his paternal an",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 147,
+        "title": "George I, Earl of March",
+        "snippet": "George de Dunbar, 10th Earl of Dunbar and March (1338–1420), 12th Lord of Annandale and Lord of the Isle of Man, was \"one of the most powerful nobles in Scotland of his time, and the rival of the Doug",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 144,
+        "title": "Haripur Barabari",
+        "snippet": "Haripur Barabari (Bengali: হরিপুর বড়বাড়ি ), is a palace in Horipur Union of Nasirnagar Upazila at Brahmanbaria district, Bangladesh earlier known as East Bengal. This palace founded by Jamindar Kris",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 141,
+        "title": "Columba de Dunbar",
+        "snippet": "Columba de Dunbar ( 1386 – 1435) was Bishop of Moray from 1422 until his death at Spynie Palace near Elgin sometime before 7 November 1435.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 149,
+        "title": "Spynie Palace",
+        "snippet": "Spynie Palace, also known as Spynie Castle, was the fortified seat of the Bishops of Moray for about 500 years. The founding of the palace dates back to the late 12th Century.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 145,
+        "title": "Gospatric, Earl of Northumbria",
+        "snippet": "Gospatric or Cospatric (from the Cumbric \"Servant of Saint Patrick\"), (died after 1073), was Earl of Northumbria, or of Bernicia, and later lord of sizable estates around Dunbar. While his paternal an",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 147,
+        "title": "George I, Earl of March",
+        "snippet": "George de Dunbar, 10th Earl of Dunbar and March (1338–1420), 12th Lord of Annandale and Lord of the Isle of Man, was \"one of the most powerful nobles in Scotland of his time, and the rival of the Doug",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 144,
+        "title": "Haripur Barabari",
+        "snippet": "Haripur Barabari (Bengali: হরিপুর বড়বাড়ি ), is a palace in Horipur Union of Nasirnagar Upazila at Brahmanbaria district, Bangladesh earlier known as East Bengal. This palace founded by Jamindar Kris",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7cad635542996dd594b97f",
+    "question": "Who is older, Tarryl Lynn Clark or Michele Marie Bachmann?",
+    "type": "bridge",
+    "gold_answer": "Michele Marie Bachmann",
+    "answer": "Michele Marie Bachmann",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Michele Marie Bachmann",
+    "hop1": [
+      {
+        "id": 11,
+        "title": "Tarryl Clark",
+        "snippet": "Tarryl Lynn Clark (born July 31, 1961) is a Minnesota politician and a former member of the Minnesota Senate. A Democrat, she represented District 15, including portions of Benton, Sherburne, and Stea",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 16,
+        "title": "Michele Bachmann",
+        "snippet": "Michele Marie Bachmann ( ; \"née\" Amble; born April 6, 1956) is an American politician. A Republican, she is a former member of the United States House of Representatives, who represented Minnesota's 6",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 11,
+        "title": "Tarryl Clark",
+        "snippet": "Tarryl Lynn Clark (born July 31, 1961) is a Minnesota politician and a former member of the Minnesota Senate. A Democrat, she represented District 15, including portions of Benton, Sherburne, and Stea",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 16,
+        "title": "Michele Bachmann",
+        "snippet": "Michele Marie Bachmann ( ; \"née\" Amble; born April 6, 1956) is an American politician. A Republican, she is a former member of the United States House of Representatives, who represented Minnesota's 6",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 20,
+        "title": "Michele Bachmann presidential campaign, 2012",
+        "snippet": "The 2012 presidential campaign of Michele Bachmann, Congresswoman of Minnesota, began in June 2011. She ran for the 2012 Republican Party nomination for president of the United States.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 15,
+        "title": "Brandy Clark",
+        "snippet": "Brandy Lynn Clark (born October 9, 1975) is an American country music singer-songwriter. Her songs have been recorded by Sheryl Crow, Miranda Lambert, The Band Perry, Reba McEntire, LeAnn Rimes, Billy",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 12,
+        "title": "Lynn Hettrick",
+        "snippet": "Lynn Clark Hettrick (born March 13, 1944), was an American politician who was a Republican member of the Nevada General Assembly. During his tenure, he was the Assembly Minority Leader for the 1997, 1",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 11,
+        "title": "Tarryl Clark",
+        "snippet": "Tarryl Lynn Clark (born July 31, 1961) is a Minnesota politician and a former member of the Minnesota Senate. A Democrat, she represented District 15, including portions of Benton, Sherburne, and Stea",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 16,
+        "title": "Michele Bachmann",
+        "snippet": "Michele Marie Bachmann ( ; \"née\" Amble; born April 6, 1956) is an American politician. A Republican, she is a former member of the United States House of Representatives, who represented Minnesota's 6",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 20,
+        "title": "Michele Bachmann presidential campaign, 2012",
+        "snippet": "The 2012 presidential campaign of Michele Bachmann, Congresswoman of Minnesota, began in June 2011. She ran for the 2012 Republican Party nomination for president of the United States.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 15,
+        "title": "Brandy Clark",
+        "snippet": "Brandy Lynn Clark (born October 9, 1975) is an American country music singer-songwriter. Her songs have been recorded by Sheryl Crow, Miranda Lambert, The Band Perry, Reba McEntire, LeAnn Rimes, Billy",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 12,
+        "title": "Lynn Hettrick",
+        "snippet": "Lynn Clark Hettrick (born March 13, 1944), was an American politician who was a Republican member of the Nevada General Assembly. During his tenure, he was the Assembly Minority Leader for the 1997, 1",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a7ea14655429930675135ab",
+    "question": "What giant silverware company was started as a religious Utopian group and was for many years run by Pierrepont Noyes?",
+    "type": "bridge",
+    "gold_answer": "Oneida Limited",
+    "answer": "Oneida Limited",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Oneida Limited",
+    "hop1": [
+      {
+        "id": 630,
+        "title": "Pierrepont Noyes",
+        "snippet": "Pierrepont Burt Noyes (August 18, 1870 – April 15, 1959) was an American businessman and writer. He was brought up in the Oneida Community, a religious Utopian group.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 621,
+        "title": "Oneida Community",
+        "snippet": "The Oneida Community was a Perfectionist religious communal society founded by John Humphrey Noyes in 1848 in Oneida, New York. The community believed that Jesus had already returned in AD 70, making ",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 630,
+        "title": "Pierrepont Noyes",
+        "snippet": "Pierrepont Burt Noyes (August 18, 1870 – April 15, 1959) was an American businessman and writer. He was brought up in the Oneida Community, a religious Utopian group.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 621,
+        "title": "Oneida Community",
+        "snippet": "The Oneida Community was a Perfectionist religious communal society founded by John Humphrey Noyes in 1848 in Oneida, New York. The community believed that Jesus had already returned in AD 70, making ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 622,
+        "title": "Oneida Community Mansion House",
+        "snippet": "The Oneida Community Mansion House is a historic house and museum that was once the home of the Oneida Community, a religiously-based socialist Utopian group led by John Humphrey Noyes. Noyes and his ",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 625,
+        "title": "New Orleans Silversmiths",
+        "snippet": "New Orleans Silversmiths is a jewelry and silverware retailer that specializes in both contemporary and antique gold jewelry, as well as antique holloware. It was established in 1938 by Karl Dingeldei",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 186,
+        "title": "General Mills",
+        "snippet": "General Mills, Inc., is an American multinational manufacturer and marketer of branded consumer foods sold through retail stores. It is headquartered in Golden Valley, Minnesota, a suburb of Minneapol",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 630,
+        "title": "Pierrepont Noyes",
+        "snippet": "Pierrepont Burt Noyes (August 18, 1870 – April 15, 1959) was an American businessman and writer. He was brought up in the Oneida Community, a religious Utopian group.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 621,
+        "title": "Oneida Community",
+        "snippet": "The Oneida Community was a Perfectionist religious communal society founded by John Humphrey Noyes in 1848 in Oneida, New York. The community believed that Jesus had already returned in AD 70, making ",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 622,
+        "title": "Oneida Community Mansion House",
+        "snippet": "The Oneida Community Mansion House is a historic house and museum that was once the home of the Oneida Community, a religiously-based socialist Utopian group led by John Humphrey Noyes. Noyes and his ",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 625,
+        "title": "New Orleans Silversmiths",
+        "snippet": "New Orleans Silversmiths is a jewelry and silverware retailer that specializes in both contemporary and antique gold jewelry, as well as antique holloware. It was established in 1938 by Karl Dingeldei",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 186,
+        "title": "General Mills",
+        "snippet": "General Mills, Inc., is an American multinational manufacturer and marketer of branded consumer foods sold through retail stores. It is headquartered in Golden Valley, Minnesota, a suburb of Minneapol",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a804032554299485f5985a0",
+    "question": "Which magazine ran for only one year, Kilobaud Microcomputing or Humbug?",
+    "type": "comparison",
+    "gold_answer": "Humbug",
+    "answer": "Humbug",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Kilobaud Microcomputing",
+    "hop1": [
+      {
+        "id": 479,
+        "title": "Humbug (magazine)",
+        "snippet": "Humbug was a humor magazine edited 1957–1958 by Harvey Kurtzman with satirical jabs at movies, television, advertising and various artifacts of popular culture, from cereal boxes to fashion photograph",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 476,
+        "title": "Kilobaud Microcomputing",
+        "snippet": "Kilobaud Microcomputing was a magazine dedicated to the computer homebrew hobbyists from 1977 to 1983.",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 476,
+        "title": "Kilobaud Microcomputing",
+        "snippet": "Kilobaud Microcomputing was a magazine dedicated to the computer homebrew hobbyists from 1977 to 1983.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 479,
+        "title": "Humbug (magazine)",
+        "snippet": "Humbug was a humor magazine edited 1957–1958 by Harvey Kurtzman with satirical jabs at movies, television, advertising and various artifacts of popular culture, from cereal boxes to fashion photograph",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 478,
+        "title": "Robert Swirsky",
+        "snippet": "Robert Swirsky (born December, 1962, Brooklyn, NY) is a computer scientist, author, and pianist. In the early 1980s, Swirsky was one of the first regular contributors to the nascent computer magazine ",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 473,
+        "title": "ROCKRGRL",
+        "snippet": "ROCKRGRL was the first national publication for female musicians in the United States. Created by Carla DeSantis, the magazine purely focused on women in music and highlighted the artistic diversity o",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 864,
+        "title": "Shape (magazine)",
+        "snippet": "Shape is a monthly English language fitness magazine started by Weider Publications in 1981, founded by Christine MacIntyre (a pioneer in women's free weight fitness) and became the number one women's",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 476,
+        "title": "Kilobaud Microcomputing",
+        "snippet": "Kilobaud Microcomputing was a magazine dedicated to the computer homebrew hobbyists from 1977 to 1983.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 479,
+        "title": "Humbug (magazine)",
+        "snippet": "Humbug was a humor magazine edited 1957–1958 by Harvey Kurtzman with satirical jabs at movies, television, advertising and various artifacts of popular culture, from cereal boxes to fashion photograph",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 478,
+        "title": "Robert Swirsky",
+        "snippet": "Robert Swirsky (born December, 1962, Brooklyn, NY) is a computer scientist, author, and pianist. In the early 1980s, Swirsky was one of the first regular contributors to the nascent computer magazine ",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 473,
+        "title": "ROCKRGRL",
+        "snippet": "ROCKRGRL was the first national publication for female musicians in the United States. Created by Carla DeSantis, the magazine purely focused on women in music and highlighted the artistic diversity o",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 864,
+        "title": "Shape (magazine)",
+        "snippet": "Shape is a monthly English language fitness magazine started by Weider Publications in 1981, founded by Christine MacIntyre (a pioneer in women's free weight fitness) and became the number one women's",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a81a4335542990a1d231e38",
+    "question": "Which voice actor plays the voice of the cartoon character that is most famous for his semi-intelligible speech and his mischievous and temperamental personality?",
+    "type": "bridge",
+    "gold_answer": "Clarence Nash",
+    "answer": "Clarence Nash",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Clarence Nash",
+    "hop1": [
+      {
+        "id": 395,
+        "title": "Donald Duck",
+        "snippet": "Donald Duck is a cartoon character created in 1934 at Walt Disney Productions. Donald is an anthropomorphic white duck with a yellow-orange bill, legs, and feet.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 399,
+        "title": "Donald Duck talk",
+        "snippet": "Donald Duck voice, formally called buccal speech, is an alaryngeal form of vocalization which uses the inner cheek to produce sound rather than the larynx. The speech is most closely associated with t",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 395,
+        "title": "Donald Duck",
+        "snippet": "Donald Duck is a cartoon character created in 1934 at Walt Disney Productions. Donald is an anthropomorphic white duck with a yellow-orange bill, legs, and feet.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 393,
+        "title": "Clarence Nash",
+        "snippet": "Clarence Charles \"Ducky\" Nash (December 7, 1904 – February 20, 1985) was an American voice actor. He is best known for the Disney cartoon character Donald Duck, whose distinctive voice he provided for",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 400,
+        "title": "Blaine County, Oklahoma",
+        "snippet": "Blaine County is a county located in the U.S. state of Oklahoma.",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 399,
+        "title": "Donald Duck talk",
+        "snippet": "Donald Duck voice, formally called buccal speech, is an alaryngeal form of vocalization which uses the inner cheek to produce sound rather than the larynx. The speech is most closely associated with t",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 398,
+        "title": "Jimmy Weldon",
+        "snippet": "Jimmy Weldon (born September 23, 1923) is an American voice actor, ventriloquist, and former television host. He is best known as the voice of the Hanna-Barbera cartoon character Yakky Doodle the litt",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 395,
+        "title": "Donald Duck",
+        "snippet": "Donald Duck is a cartoon character created in 1934 at Walt Disney Productions. Donald is an anthropomorphic white duck with a yellow-orange bill, legs, and feet.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 393,
+        "title": "Clarence Nash",
+        "snippet": "Clarence Charles \"Ducky\" Nash (December 7, 1904 – February 20, 1985) was an American voice actor. He is best known for the Disney cartoon character Donald Duck, whose distinctive voice he provided for",
+        "score": 0.9,
+        "is_gold": false
+      },
+      {
+        "id": 400,
+        "title": "Blaine County, Oklahoma",
+        "snippet": "Blaine County is a county located in the U.S. state of Oklahoma.",
+        "score": 0.8,
+        "is_gold": true
+      },
+      {
+        "id": 399,
+        "title": "Donald Duck talk",
+        "snippet": "Donald Duck voice, formally called buccal speech, is an alaryngeal form of vocalization which uses the inner cheek to produce sound rather than the larynx. The speech is most closely associated with t",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 398,
+        "title": "Jimmy Weldon",
+        "snippet": "Jimmy Weldon (born September 23, 1923) is an American voice actor, ventriloquist, and former television host. He is best known as the voice of the Hanna-Barbera cartoon character Yakky Doodle the litt",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a821c95554299676cceb219",
+    "question": "The subject of McGinniss' 1983 book \"Fatal Vision\" was convicted of murder in what year?",
+    "type": "bridge",
+    "gold_answer": "1979",
+    "answer": "1979",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Dr. Jeffrey R. MacDonald",
+    "hop1": [
+      {
+        "id": 746,
+        "title": "The Journalist and the Murderer",
+        "snippet": "The Journalist and the Murderer is a study by Janet Malcolm about the ethics of journalism, published by Alfred A. Knopf/Random House in 1990.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 750,
+        "title": "Fatal Vision (disambiguation)",
+        "snippet": "Fatal Vision is the 1983 true crime book by Joe McGinniss which lies at the center of the \"Fatal Vision\" controversy.",
+        "score": 0.9,
+        "is_gold": false
+      }
+    ],
+    "hop2": [
+      {
+        "id": 746,
+        "title": "The Journalist and the Murderer",
+        "snippet": "The Journalist and the Murderer is a study by Janet Malcolm about the ethics of journalism, published by Alfred A. Knopf/Random House in 1990.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 748,
+        "title": "Jeffrey R. MacDonald",
+        "snippet": "Jeffrey Robert MacDonald (born October 12, 1943) is an American medical doctor who was convicted in 1979 of murdering his pregnant wife and two daughters in February 1970.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 750,
+        "title": "Fatal Vision (disambiguation)",
+        "snippet": "Fatal Vision is the 1983 true crime book by Joe McGinniss which lies at the center of the \"Fatal Vision\" controversy.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 749,
+        "title": "Fatal Vision controversy",
+        "snippet": "The controversy over Fatal Vision, journalist and author Joe McGinniss's best-selling 1983 true crime book, is a decades-long dispute spanning several court cases and discussed in several other publis",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 747,
+        "title": "Fatal Vision (miniseries)",
+        "snippet": "Fatal Vision is a 1984 American television miniseries based on the account, in the book of the same name, of the murders in 1970 at Fort Bragg of the wife and daughters of U.S. Army officer Jeffrey R.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 746,
+        "title": "The Journalist and the Murderer",
+        "snippet": "The Journalist and the Murderer is a study by Janet Malcolm about the ethics of journalism, published by Alfred A. Knopf/Random House in 1990.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 748,
+        "title": "Jeffrey R. MacDonald",
+        "snippet": "Jeffrey Robert MacDonald (born October 12, 1943) is an American medical doctor who was convicted in 1979 of murdering his pregnant wife and two daughters in February 1970.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 750,
+        "title": "Fatal Vision (disambiguation)",
+        "snippet": "Fatal Vision is the 1983 true crime book by Joe McGinniss which lies at the center of the \"Fatal Vision\" controversy.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 749,
+        "title": "Fatal Vision controversy",
+        "snippet": "The controversy over Fatal Vision, journalist and author Joe McGinniss's best-selling 1983 true crime book, is a decades-long dispute spanning several court cases and discussed in several other publis",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 747,
+        "title": "Fatal Vision (miniseries)",
+        "snippet": "Fatal Vision is a 1984 American television miniseries based on the account, in the book of the same name, of the murders in 1970 at Fort Bragg of the wife and daughters of U.S. Army officer Jeffrey R.",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a839f985542996488c2e47d",
+    "question": "Nostie lies a short distance from one of Scotland's popular tourist attractions a small tidal island dominated by a picturesque castle that frequently apperas in what?",
+    "type": "bridge",
+    "gold_answer": "photographs, film and television",
+    "answer": "photographs, film and television",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "Eilean Donan Castle",
+    "hop1": [
+      {
+        "id": 827,
+        "title": "Nostie",
+        "snippet": "Nostie (Scottish Gaelic: \"Ceann na Mòna\" ) is a small remote hamlet, lying on Nostie Bay, an inlet at the northeastern end of the sea loch, Loch Alsh in the Scottish Highlands and is in the council ar",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 823,
+        "title": "Eilean Donan",
+        "snippet": "Eilean Donan (Scottish Gaelic: \"Eilean Donnain\" ) is a small tidal island where three sea lochs meet, Loch Duich, Loch Long and Loch Alsh, in the western Highlands of Scotland. A picturesque castle th",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 827,
+        "title": "Nostie",
+        "snippet": "Nostie (Scottish Gaelic: \"Ceann na Mòna\" ) is a small remote hamlet, lying on Nostie Bay, an inlet at the northeastern end of the sea loch, Loch Alsh in the Scottish Highlands and is in the council ar",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 823,
+        "title": "Eilean Donan",
+        "snippet": "Eilean Donan (Scottish Gaelic: \"Eilean Donnain\" ) is a small tidal island where three sea lochs meet, Loch Duich, Loch Long and Loch Alsh, in the western Highlands of Scotland. A picturesque castle th",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 822,
+        "title": "St Patrick's Isle",
+        "snippet": "St Patrick's Isle (Manx: \"Ynnys Pherick\" ) is a small tidal island off the Isle of Man in the Irish Sea, largely occupied by Peel Castle and noted for its attractive and relatively well preserved hist",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 829,
+        "title": "Castle Island, Scotland",
+        "snippet": "Castle Island (Scottish Gaelic: \"Eilean a' Chaisteil\" ) or Allimturrail is a small tidal island, lying off the east coast of Little Cumbrae, and to the west of Trail Island, in the Firth of Clyde. It ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 828,
+        "title": "Sully Island",
+        "snippet": "Sully Island (Welsh: Ynys Sili) is a small tidal island and Site of Special Scientific Interest at the hamlet of Swanbridge, Vale of Glamorgan, 400 yards off the northern coast of the Bristol Channel,",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 827,
+        "title": "Nostie",
+        "snippet": "Nostie (Scottish Gaelic: \"Ceann na Mòna\" ) is a small remote hamlet, lying on Nostie Bay, an inlet at the northeastern end of the sea loch, Loch Alsh in the Scottish Highlands and is in the council ar",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 823,
+        "title": "Eilean Donan",
+        "snippet": "Eilean Donan (Scottish Gaelic: \"Eilean Donnain\" ) is a small tidal island where three sea lochs meet, Loch Duich, Loch Long and Loch Alsh, in the western Highlands of Scotland. A picturesque castle th",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 822,
+        "title": "St Patrick's Isle",
+        "snippet": "St Patrick's Isle (Manx: \"Ynnys Pherick\" ) is a small tidal island off the Isle of Man in the Irish Sea, largely occupied by Peel Castle and noted for its attractive and relatively well preserved hist",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 829,
+        "title": "Castle Island, Scotland",
+        "snippet": "Castle Island (Scottish Gaelic: \"Eilean a' Chaisteil\" ) or Allimturrail is a small tidal island, lying off the east coast of Little Cumbrae, and to the west of Trail Island, in the Firth of Clyde. It ",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 828,
+        "title": "Sully Island",
+        "snippet": "Sully Island (Welsh: Ynys Sili) is a small tidal island and Site of Special Scientific Interest at the hamlet of Swanbridge, Vale of Glamorgan, 400 yards off the northern coast of the Bristol Channel,",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a85f4425542994775f606c4",
+    "question": "What movie genre does both \"The Trials of Life\" and \"Human\" belong to?",
+    "type": "comparison",
+    "gold_answer": "documentary",
+    "answer": "documentary",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "The Trials of Life",
+    "hop1": [
+      {
+        "id": 128,
+        "title": "Human (2015 film)",
+        "snippet": "Human is a 2015 documentary by French environmentalist Yann Arthus-Bertrand. The film is almost entirely composed of exclusive aerial footage and first-person stories told into the camera.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 127,
+        "title": "The Trials of Life",
+        "snippet": "The Trials of Life: A Natural History of Behaviour is a BBC nature documentary series written and presented by David Attenborough, first transmitted in the United Kingdom from 3 October 1990.",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 128,
+        "title": "Human (2015 film)",
+        "snippet": "Human is a 2015 documentary by French environmentalist Yann Arthus-Bertrand. The film is almost entirely composed of exclusive aerial footage and first-person stories told into the camera.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 127,
+        "title": "The Trials of Life",
+        "snippet": "The Trials of Life: A Natural History of Behaviour is a BBC nature documentary series written and presented by David Attenborough, first transmitted in the United Kingdom from 3 October 1990.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 257,
+        "title": "The Fate of the Furious",
+        "snippet": "The Fate of the Furious (alternatively known as Fast & Furious 8 and Fast 8, and often stylized as F8) is a 2017 American action film directed by F. Gary Gray and written by Chris Morgan.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 254,
+        "title": "Monster (2003 film)",
+        "snippet": "Monster is a 2003 biographical crime drama film written and directed by Patty Jenkins. The film is about serial killer Aileen Wuornos, a former prostitute who was executed in Florida in 2002 for killi",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 720,
+        "title": "Unbroken (film)",
+        "snippet": "Unbroken is a 2014 American war film produced and directed by Angelina Jolie, written by the Coen brothers, Richard LaGravenese, and William Nicholson, based on the 2010 non-fiction book by Laura Hill",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 128,
+        "title": "Human (2015 film)",
+        "snippet": "Human is a 2015 documentary by French environmentalist Yann Arthus-Bertrand. The film is almost entirely composed of exclusive aerial footage and first-person stories told into the camera.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 127,
+        "title": "The Trials of Life",
+        "snippet": "The Trials of Life: A Natural History of Behaviour is a BBC nature documentary series written and presented by David Attenborough, first transmitted in the United Kingdom from 3 October 1990.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 257,
+        "title": "The Fate of the Furious",
+        "snippet": "The Fate of the Furious (alternatively known as Fast & Furious 8 and Fast 8, and often stylized as F8) is a 2017 American action film directed by F. Gary Gray and written by Chris Morgan.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 254,
+        "title": "Monster (2003 film)",
+        "snippet": "Monster is a 2003 biographical crime drama film written and directed by Patty Jenkins. The film is about serial killer Aileen Wuornos, a former prostitute who was executed in Florida in 2002 for killi",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 720,
+        "title": "Unbroken (film)",
+        "snippet": "Unbroken is a 2014 American war film produced and directed by Angelina Jolie, written by the Coen brothers, Richard LaGravenese, and William Nicholson, based on the 2010 non-fiction book by Laura Hill",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a872c3f5542994775f607a8",
+    "question": "Which company is an American petroleum company, EOG Resources Inc. or General Mills Inc.?",
+    "type": "comparison",
+    "gold_answer": "EOG Resources, Inc.",
+    "answer": "EOG Resources Inc.",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "EOG Resources Inc.",
+    "hop1": [
+      {
+        "id": 181,
+        "title": "EOG Resources",
+        "snippet": "EOG Resources, Inc. (successor to Enron Oil & Gas Company) is an American petroleum and natural gas exploration company headquartered in the Heritage Plaza building in Houston, Texas.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 186,
+        "title": "General Mills",
+        "snippet": "General Mills, Inc., is an American multinational manufacturer and marketer of branded consumer foods sold through retail stores. It is headquartered in Golden Valley, Minnesota, a suburb of Minneapol",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 181,
+        "title": "EOG Resources",
+        "snippet": "EOG Resources, Inc. (successor to Enron Oil & Gas Company) is an American petroleum and natural gas exploration company headquartered in the Heritage Plaza building in Houston, Texas.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 186,
+        "title": "General Mills",
+        "snippet": "General Mills, Inc., is an American multinational manufacturer and marketer of branded consumer foods sold through retail stores. It is headquartered in Golden Valley, Minnesota, a suburb of Minneapol",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 189,
+        "title": "Pillsbury Company",
+        "snippet": "Pillsbury is an American brand name used by Minneapolis-based General Mills and Orrville, Ohio-based J.M. Smucker Company.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 184,
+        "title": "Plains Exploration &amp; Production",
+        "snippet": "Plains Exploration & Production was an American petroleum company based in Houston, Texas. A spin-off from Plains Resources, Inc., the company was founded in 2002.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 454,
+        "title": "Southern Company",
+        "snippet": "Southern Company is an American gas and electric utility holding company based in the southern United States. It is headquartered in Atlanta, Georgia, with executive offices also located in Birmingham",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 181,
+        "title": "EOG Resources",
+        "snippet": "EOG Resources, Inc. (successor to Enron Oil & Gas Company) is an American petroleum and natural gas exploration company headquartered in the Heritage Plaza building in Houston, Texas.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 186,
+        "title": "General Mills",
+        "snippet": "General Mills, Inc., is an American multinational manufacturer and marketer of branded consumer foods sold through retail stores. It is headquartered in Golden Valley, Minnesota, a suburb of Minneapol",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 189,
+        "title": "Pillsbury Company",
+        "snippet": "Pillsbury is an American brand name used by Minneapolis-based General Mills and Orrville, Ohio-based J.M. Smucker Company.",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 184,
+        "title": "Plains Exploration &amp; Production",
+        "snippet": "Plains Exploration & Production was an American petroleum company based in Houston, Texas. A spin-off from Plains Resources, Inc., the company was founded in 2002.",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 454,
+        "title": "Southern Company",
+        "snippet": "Southern Company is an American gas and electric utility holding company based in the southern United States. It is headquartered in Atlanta, Georgia, with executive offices also located in Birmingham",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  },
+  {
+    "id": "5a88d745554299206df2b378",
+    "question": "What occupation was shared by David Yates and Pietro Germi?",
+    "type": "comparison",
+    "gold_answer": "director",
+    "answer": "director",
+    "em": 1,
+    "f1": 1.0,
+    "bridge": "David Yates",
+    "hop1": [
+      {
+        "id": 228,
+        "title": "Pietro Germi",
+        "snippet": "Pietro Germi (] ; 14 September 1914 – 5 December 1974) was an Italian actor, screenwriter, and director. Germi was born in Genoa, Liguria, to a lower-middle-class family.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 225,
+        "title": "David Yates",
+        "snippet": "David Yates (born (1963--)08 1963 ) is an English filmmaker who has directed feature films, short films, and television productions.",
+        "score": 0.9,
+        "is_gold": true
+      }
+    ],
+    "hop2": [
+      {
+        "id": 225,
+        "title": "David Yates",
+        "snippet": "David Yates (born (1963--)08 1963 ) is an English filmmaker who has directed feature films, short films, and television productions.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 228,
+        "title": "Pietro Germi",
+        "snippet": "Pietro Germi (] ; 14 September 1914 – 5 December 1974) was an Italian actor, screenwriter, and director. Germi was born in Genoa, Liguria, to a lower-middle-class family.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 221,
+        "title": "Divorce Italian Style",
+        "snippet": "Divorce Italian Style (Italian: \"Divorzio all'italiana\" ) is a 1961 Italian comedy film directed by Pietro Germi. The screenplay was written by Ennio De Concini, Pietro Germi, Alfredo Giannetti, and A",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 222,
+        "title": "Ottavio Alessi",
+        "snippet": "Born in Cammarata, Province of Agrigento, Alessi entered the film industry in 1940 as an assistant director. In 1945 he started an intense career as a screenwriter, alternating between genre films and",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 227,
+        "title": "Cineriz",
+        "snippet": "Cineriz was an Italian media company, involved primarily in the production and distribution of films, founded in the early 50s by the businessman Angelo Rizzoli. The company catalogue counts also many",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ],
+    "final": [
+      {
+        "id": 225,
+        "title": "David Yates",
+        "snippet": "David Yates (born (1963--)08 1963 ) is an English filmmaker who has directed feature films, short films, and television productions.",
+        "score": 1.0,
+        "is_gold": true
+      },
+      {
+        "id": 228,
+        "title": "Pietro Germi",
+        "snippet": "Pietro Germi (] ; 14 September 1914 – 5 December 1974) was an Italian actor, screenwriter, and director. Germi was born in Genoa, Liguria, to a lower-middle-class family.",
+        "score": 0.9,
+        "is_gold": true
+      },
+      {
+        "id": 221,
+        "title": "Divorce Italian Style",
+        "snippet": "Divorce Italian Style (Italian: \"Divorzio all'italiana\" ) is a 1961 Italian comedy film directed by Pietro Germi. The screenplay was written by Ennio De Concini, Pietro Germi, Alfredo Giannetti, and A",
+        "score": 0.8,
+        "is_gold": false
+      },
+      {
+        "id": 222,
+        "title": "Ottavio Alessi",
+        "snippet": "Born in Cammarata, Province of Agrigento, Alessi entered the film industry in 1940 as an assistant director. In 1945 he started an intense career as a screenwriter, alternating between genre films and",
+        "score": 0.7,
+        "is_gold": false
+      },
+      {
+        "id": 227,
+        "title": "Cineriz",
+        "snippet": "Cineriz was an Italian media company, involved primarily in the production and distribution of films, founded in the early 50s by the businessman Angelo Rizzoli. The company catalogue counts also many",
+        "score": 0.6,
+        "is_gold": false
+      }
+    ]
+  }
+]

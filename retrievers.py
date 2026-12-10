@@ -105,9 +105,8 @@ def rerank_by_text(cur, text, question_id, scope, k):
     return rerank(text, candidates, bodies)[:k]
 
 
-def multihop_retriever(cur, question_id, scope, k, rng=None):
+def multihop_retriever(cur, question_id, scope, k, rng=None, trace: dict | None = None):
     question = db.fetch_question_text(cur, question_id)
-
     hop1 = rerank_by_text(cur, question, question_id, scope, 2)
     hop1_bodies = db.fetch_bodies_by_ids(cur, hop1)
     bridge = extract_bridge(question, [hop1_bodies[i] for i in hop1], cur=cur)
@@ -115,4 +114,7 @@ def multihop_retriever(cur, question_id, scope, k, rng=None):
     hop2 = rerank_by_text(cur, f"{question} {bridge}", question_id, scope, k)
     merged = hop1 + [i for i in hop2 if i not in hop1]
     merged = rerank(f"{question} {bridge}", merged, db.fetch_bodies_by_ids(cur, merged))
+
+    if trace is not None:
+        trace.update(hop1=hop1, bridge=bridge, hop2=hop2[:5], final=merged[:k])
     return merged[:k]
