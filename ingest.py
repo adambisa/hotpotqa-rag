@@ -4,6 +4,9 @@ from pathlib import Path
 from collections import defaultdict
 from db import *
 
+import argparse
+import random
+
 def parse_paragraphs(data):
     rows = []
     for record in data:
@@ -49,17 +52,31 @@ def parse_question_paragraphs(data, title_to_id):
 
     return question_paragraphs
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Load HotpotQA dev questions and paragraphs into the DB")
+    parser.add_argument("--heldout", action="store_true", help="add 500 held-outq questions (seed 500, disjoint from the existing ones)")
+    return parser.parse_args()
 
 def main():
-    with open("data/sample/golden100.json") as f:
-        gold_data = json.load(f)
-
+    args = parse_args()
     with connect_to_db() as conn, conn.cursor() as cur:
-        truncate_all(cur)
-        insert_paragraphs(cur, parse_paragraphs(gold_data))
+        if args.heldout:
+            with open("data/raw/hotpot_dev_distractor.jsonl") as f:
+                dev = [json.loads(line) for line in f]
+            cur.execute("SELECT id FROM questions")
+            existing = {r[0] for r in cur.fetchall()}
+            pool = [q for q in dev if q["id"] not in existing]
+            random.Random(500).shuffle(pool)
+            data, split = pool[:500], "heldout"
+        else:
+            with open("data/sample/golden100.json") as f:
+                data = json.load(f)
+            truncate_all(cur)
+            split = "dev"
+        insert_paragraphs(cur, parse_paragraphs(data))
         tti = fetch_title_ids(cur)
-        insert_questions(cur, parse_questions(gold_data, tti))
-        insert_question_paragraphs(cur, parse_question_paragraphs(gold_data, tti))
+        insert_questions(cur, parse_questions(data, tti), split)
+        insert_question_paragraphs(cur, parse_question_paragraphs(data, tti))
 
 if __name__ == "__main__":
     main()

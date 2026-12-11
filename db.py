@@ -5,6 +5,15 @@ from pgvector.psycopg import register_vector
 
 load_dotenv()
 
+
+SPLIT = "dev"
+
+SPLIT_FILTER = """
+WHERE id IN (SELECT qp.paragraph_id FROM question_paragraphs qp
+             JOIN questions q ON q.id = qp.question_id
+             WHERE q.split = %(split)s)
+"""
+
 def connect_to_db():
     conn = psycopg.connect(os.getenv("DATABASE_URL"))
     register_vector(conn)
@@ -22,11 +31,11 @@ def insert_paragraphs(cur, rows):
 def update_embeddings(cur, rows:list[dict]):
     cur.executemany("UPDATE paragraphs SET embedding = %(embedding)s WHERE id = %(id)s", rows)
 
-def insert_questions(cur, rows):
+def insert_questions(cur, rows, split="dev"):
     cur.executemany(
-        "INSERT INTO questions (id, question, answer, type, level) "
-        "VALUES (%(id)s, %(question)s, %(answer)s, %(type)s, %(level)s)",
-        rows,
+        "INSERT INTO questions (id, question, answer, type, level, split) "
+        "VALUES (%(id)s, %(question)s, %(answer)s, %(type)s, %(level)s, %(split)s)",
+        [{**r, "split": split} for r in rows],
     )
 
 def insert_question_paragraphs(cur, rows):
@@ -53,9 +62,9 @@ def fetch_pool_ids(cur, question_id):
 def fetch_global_ids(cur):
     cur.execute("SELECT id FROM paragraphs ORDER BY id")
     return [row[0] for row in cur.fetchall()]
-    
-def fetch_questions(cur):
-    cur.execute("SELECT id, type FROM QUESTIONS ORDER BY id")
+
+def fetch_questions(cur, split="dev"):
+    cur.execute("SELECT id, type FROM questions WHERE split = %s ORDER BY id", (split,))
     return cur.fetchall()
 
 def fetch_question_text(cur, question_id) -> str:
@@ -67,14 +76,14 @@ def fetch_question_text(cur, question_id) -> str:
 
 def search_fts_global(cur, text: str, k: int) -> list[int]:
     cur.execute(
-        """
-        SELECT id FROM paragraphs
+        "SELECT id FROM paragraphs " + SPLIT_FILTER + """
         ORDER BY ts_rank('{0.1, 0.2, 0.4, 0.3}', tsv, replace(plainto_tsquery('english', %(text)s)::text, '&', '|')::tsquery) DESC
         LIMIT %(k)s
         """,
-        {"text": text, "k": k},
+        {"text": text, "k": k, "split": SPLIT},
     )
     return [row[0] for row in cur.fetchall()]
+
 def search_fts_pool(cur, question_id: str, text: str, k: int) -> list[int]:
     cur.execute(
         """
@@ -95,7 +104,10 @@ def fetch_paragraph_bodies(cur) -> list[tuple[int, str]]:
     return cur.fetchall()
 
 def search_vector_global(cur, query_vector, k):
-    cur.execute("SELECT id FROM paragraphs ORDER BY embedding <=> %(query_vector)s LIMIT %(k)s", ({"query_vector": query_vector, "k": k}))
+    cur.execute(
+        f"SELECT id FROM paragraphs {SPLIT_FILTER} ORDER BY embedding <=> %(query_vector)s LIMIT %(k)s",
+        {"query_vector": query_vector, "k": k, "split": SPLIT},
+    )
     return [row[0] for row in cur.fetchall()]
 
 def search_vector_pool(cur, question_id: str, query_vec, k: int) -> list[int]:

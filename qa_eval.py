@@ -32,11 +32,13 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=20)
     parser.add_argument("--source", choices=PASSAGE_SOURCES)
+    parser.add_argument("--split", choices=["dev", "heldout"], default="dev")
     args = parser.parse_args()
+    db.SPLIT = args.split
     sources = [args.source] if args.source else list(PASSAGE_SOURCES)
 
     with db.connect_to_db() as conn, conn.cursor() as cur:
-        questions = db.fetch_questions(cur)[: args.limit]
+        questions = db.fetch_questions(cur, args.split)[: args.limit]
         print(f"{'source':<10}{'EM':>8}{'F1':>8}")
         for name in sources:
             em, f = run_qa(cur, questions, PASSAGE_SOURCES[name])

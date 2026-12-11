@@ -26,6 +26,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--retriever", choices=list(RETRIEVERS))
     parser.add_argument("--scope", choices=SCOPES)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--split", choices=["dev", "heldout"], default="dev")
     return parser.parse_args()
 
 
@@ -43,11 +44,12 @@ def run_eval(cur, questions, gold_by_question, retriever, scope, seed) -> dict:
 
 def main():
     args = parse_args()
+    db.SPLIT = args.split
     names = [args.retriever] if args.retriever else list(RETRIEVERS)
     scopes = [args.scope] if args.scope else list(SCOPES)
 
     with db.connect_to_db() as conn, conn.cursor() as cur:
-        questions = db.fetch_questions(cur)                      # [(qid, type), ...]
+        questions = db.fetch_questions(cur, args.split)                      # [(qid, type), ...]
         gold_by_question = {qid: db.fetch_gold_ids(cur, qid) for qid, _ in questions}
 
         groups = {
