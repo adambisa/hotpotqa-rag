@@ -47,15 +47,42 @@ Notes:
 
 Needs Docker, [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com).
 
+**1. Database** (Postgres 17 + pgvector on port 5555)
+
 ```bash
-docker compose up -d                                              # TODO: match actual setup (Postgres 17 + pgvector, port 5555)
+cp .env.example .env
+docker compose up -d
 docker exec -i rag-db psql -U postgres -d rag < db/schema.sql
-uv sync
-uv run python ingest.py && uv run python embed.py
-ollama pull qwen2.5:7b
-
-uv run python evaluate.py --retriever multihop --scope global     # retrieval
-uv run python qa_eval.py --source multihop                        # answers
-
-uv run python export_traces.py && cd demo && npm i && npm run dev # demo replay
 ```
+
+**2. Data and embeddings**
+
+```bash
+uv sync
+# HotpotQA dev set, distractor setting (7,405 questions)
+uv run python -c "from datasets import load_dataset; load_dataset('hotpotqa/hotpot_qa', 'distractor', split='validation').to_json('data/raw/hotpot_dev_distractor.jsonl')"
+uv run python ingest.py             # 100 dev questions from data/sample/golden100.json
+uv run python ingest.py --heldout   # + 500 held-out questions, disjoint from those
+uv run python embeddings.py
+ollama pull qwen2.5:7b
+```
+
+**3. Evaluate** (the results above use the held-out split)
+
+```bash
+uv run python evaluate.py --retriever multihop --scope global --split heldout
+uv run python qa_eval.py --source multihop --split heldout --limit 500
+```
+
+**4. Demo replay**
+
+```bash
+uv run python extract_traces.py
+cd demo && npm install && npm run dev
+```
+
+## License
+
+Code: [MIT](LICENSE).
+
+Data: `data/sample/golden100.json` and `demo/traces.json` contain text from [HotpotQA](https://hotpotqa.github.io/) (Yang et al., 2018), which is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those files are shared under the same license.

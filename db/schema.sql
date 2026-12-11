@@ -31,7 +31,8 @@ CREATE TABLE IF NOT EXISTS questions (
     question TEXT NOT NULL,
     answer TEXT NOT NULL,
     type TEXT NOT NULL,
-    level TEXT NOT NULL
+    level TEXT NOT NULL,
+    split TEXT NOT NULL DEFAULT 'dev'   -- 'dev' (golden100) or 'heldout'
 );
 
 CREATE TABLE IF NOT EXISTS question_paragraphs (
