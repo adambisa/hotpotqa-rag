@@ -29,3 +29,6 @@ wheels/
 .cursor/
 .idea/
 .DS_Store
+# Run logs
+*.log
+output.txt
